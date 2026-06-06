@@ -1,0 +1,7 @@
+# Environment variables / API Keys
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/

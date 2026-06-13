@@ -5,14 +5,28 @@ import os
 from dotenv import load_dotenv
 from pathlib import Path
 
-# Load .env from the project root (parent directory)
-env_path = Path(__file__).parent.parent / ".env"
-load_dotenv(dotenv_path=env_path)
+# Locate a .env file by walking up parent directories; fall back to environment vars
+env_path = None
+for parent in Path(__file__).resolve().parents:
+    candidate = parent / ".env"
+    if candidate.exists():
+        env_path = candidate
+        break
+
+if env_path:
+    load_dotenv(dotenv_path=env_path)
+    print(f"Loaded .env from {env_path}")
+else:
+    # Try default locations (current working directory) and rely on os.environ
+    load_dotenv()
+    print("No .env found in parent directories; falling back to environment variables and local .env if present.")
 
 # 1. Initialize YouTube API Client
 API_KEY = os.getenv("YOUTUBE_API_KEY")
 if not API_KEY:
-    raise ValueError("YOUTUBE_API_KEY not found in .env file")
+    raise ValueError(
+        "YOUTUBE_API_KEY not found. Add a .env with YOUTUBE_API_KEY=your_key in the project root or set the environment variable YOUTUBE_API_KEY and re-run the script."
+    )
 
 youtube = googleapiclient.discovery.build("youtube", "v3", developerKey=API_KEY)
 
@@ -98,7 +112,7 @@ df_yt = pd.DataFrame(yt_data)
 if not df_yt.empty:
     # Ensure directory exists before saving
     os.makedirs('YouTube_Data_Extraction', exist_ok=True)
-    df_yt.to_csv('YouTube_Data_Extraction/youtube_independent_news.csv', index=False)
+    df_yt.to_csv('Data/1. Raw/Youtube/youtube_metadata.csv', index=False)
     print(f"Success! Collected {len(df_yt)} YouTube records!")
 else:
     print("Collected 0 records. Check date filters or API usage limits.")

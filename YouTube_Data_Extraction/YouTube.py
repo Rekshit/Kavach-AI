@@ -76,12 +76,13 @@ for name, channel_id in creators.items():
                 
                 video_id = snippet['resourceId']['videoId']
                 yt_data.append({
+                    'video_id': video_id,
                     'platform': 'YouTube',
                     'creator': name,
                     'title': snippet['title'],
                     'description': snippet['description'],
                     'published_at': pub_at_str,
-                    'video_url': f"https://youtube.com{video_id}"
+                    'video_url': f"https://www.youtube.com/watch?v={video_id}"
                 })
                 videos_fetched += 1
                 

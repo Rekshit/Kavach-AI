@@ -1,0 +1,103 @@
+import googleapiclient.discovery
+import pandas as pd
+from datetime import datetime, timedelta, timezone
+import os
+from dotenv import load_dotenv
+from pathlib import Path
+
+# Load .env from the project root (parent directory)
+env_path = Path(__file__).parent.parent / ".env"
+load_dotenv(dotenv_path=env_path)
+
+# 1. Initialize YouTube API Client
+API_KEY = os.getenv("YOUTUBE_API_KEY")
+if not API_KEY:
+    raise ValueError("YOUTUBE_API_KEY not found in .env file")
+
+youtube = googleapiclient.discovery.build("youtube", "v3", developerKey=API_KEY)
+
+# 2. FIX: Use exact Channel IDs instead of names
+# You can find these IDs in the channel's "About" page or via a free online YouTube ID finder
+creators = {
+    "Dhruv Rathee": "UC-CSyyi47VX1lD9zyeABW3w", 
+    "TheRedMike": "UCW9A1mvMHxVrGViwx4WCbcQ", 
+    "Prabhjot Speaks": "UCHvKJ6u9t9weize9wSSwbBQ",
+    "HARSHIT YADAV": "UC0ns0pA6WNxLhVJxJoyWg7Q"
+}
+
+two_months_ago = datetime.now(timezone.utc) - timedelta(days=60)
+yt_data = []
+
+print("Starting YouTube data collection...")
+
+for name, channel_id in creators.items():
+    print(f"Fetching videos for: {name}")
+    try:
+        # Step A: Get the 'Uploads' playlist ID for the channel
+        ch_request = youtube.channels().list(
+            part="contentDetails",
+            id=channel_id
+        )
+        ch_response = ch_request.execute()
+        
+        if not ch_response.get('items'):
+            print(f"Channel ID not found for {name}")
+            continue
+            
+        uploads_playlist_id = ch_response['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+        
+        # Step B: Paginate through the uploads playlist (up to 200 videos)
+        next_page_token = None
+        videos_fetched = 0
+        max_videos_per_creator = 200
+        
+        while videos_fetched < max_videos_per_creator:
+            pl_request = youtube.playlistItems().list(
+                part="snippet",
+                playlistId=uploads_playlist_id,
+                maxResults=50,  # Max allowed per request
+                pageToken=next_page_token
+            )
+            pl_response = pl_request.execute()
+            
+            items = pl_response.get('items', [])
+            if not items:
+                break
+                
+            for item in items:
+                snippet = item['snippet']
+                pub_at_str = snippet['publishedAt']
+                # Convert YouTube timestamp string to timezone-aware datetime object
+                pub_at_dt = datetime.strptime(pub_at_str, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                
+                # Filter by date (Stop if video is older than 60 days)
+                if pub_at_dt < two_months_ago:
+                    continue
+                
+                video_id = snippet['resourceId']['videoId']
+                yt_data.append({
+                    'platform': 'YouTube',
+                    'creator': name,
+                    'title': snippet['title'],
+                    'description': snippet['description'],
+                    'published_at': pub_at_str,
+                    'video_url': f"https://youtube.com{video_id}"
+                })
+                videos_fetched += 1
+                
+            next_page_token = pl_response.get('nextPageToken')
+            if not next_page_token:
+                break  # No more videos left in the channel
+                
+    except Exception as e:
+        print(f"Error fetching data for {name}: {e}")
+
+# 4. Save results
+df_yt = pd.DataFrame(yt_data)
+if not df_yt.empty:
+    # Ensure directory exists before saving
+    os.makedirs('YouTube_Data_Extraction', exist_ok=True)
+    df_yt.to_csv('YouTube_Data_Extraction/youtube_independent_news.csv', index=False)
+    print(f"Success! Collected {len(df_yt)} YouTube records!")
+else:
+    print("Collected 0 records. Check date filters or API usage limits.")

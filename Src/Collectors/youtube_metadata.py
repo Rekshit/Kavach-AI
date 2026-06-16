@@ -30,8 +30,7 @@ if not API_KEY:
 
 youtube = googleapiclient.discovery.build("youtube", "v3", developerKey=API_KEY)
 
-# 2. FIX: Use exact Channel IDs instead of names
-# You can find these IDs in the channel's "About" page or via a free online YouTube ID finder
+# 2. Use exact Channel IDs instead of names
 creators = {
     "Dhruv Rathee": "UC-CSyyi47VX1lD9zyeABW3w", 
     "TheRedMike": "UCW9A1mvMHxVrGViwx4WCbcQ", 
@@ -107,12 +106,55 @@ for name, channel_id in creators.items():
     except Exception as e:
         print(f"Error fetching data for {name}: {e}")
 
-# 4. Save results
-df_yt = pd.DataFrame(yt_data)
-if not df_yt.empty:
-    # Ensure directory exists before saving
-    os.makedirs('YouTube_Data_Extraction', exist_ok=True)
-    df_yt.to_csv('Data/1. Raw/Youtube/youtube_metadata.csv', index=False)
-    print(f"Success! Collected {len(df_yt)} YouTube records!")
+# 4. Save results (Append new videos, remove duplicates, keep sorted)
+
+output_file = "Data/1. Raw/Youtube/youtube_metadata.csv"
+
+new_df = pd.DataFrame(yt_data)
+
+if os.path.exists(output_file):
+    old_df = pd.read_csv(output_file)
+
+    # Combine old and new data
+    combined_df = pd.concat([old_df, new_df], ignore_index=True)
+
+    # Remove duplicate videos
+    combined_df.drop_duplicates(
+        subset=["video_id"],
+        keep="first",
+        inplace=True
+    )
 else:
-    print("Collected 0 records. Check date filters or API usage limits.")
+    combined_df = new_df
+
+# Convert date column for sorting
+combined_df["published_at"] = pd.to_datetime(combined_df["published_at"])
+
+# Keep creators in the order defined above
+creator_order = [
+    "Dhruv Rathee",
+    "TheRedMike",
+    "Prabhjot Speaks",
+    "HARSHIT YADAV"
+]
+
+combined_df["creator"] = pd.Categorical(
+    combined_df["creator"],
+    categories=creator_order,
+    ordered=True
+)
+
+# Sort by creator and then newest videos first
+combined_df = combined_df.sort_values(
+    by=["creator", "published_at"],
+    ascending=[True, False]
+)
+
+# Convert back to string format before saving
+combined_df["published_at"] = combined_df["published_at"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+# Save
+combined_df.to_csv(output_file, index=False)
+
+print(f"Total videos stored: {len(combined_df)}")
+print(f"Saved to: {output_file}")

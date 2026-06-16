@@ -41,7 +41,7 @@ OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
 # SETTINGS
 # ==================================================
 
-MAX_VIDEOS_PER_RUN = 10
+MAX_VIDEOS_PER_RUN = 25
 MIN_DELAY = 2
 MAX_DELAY = 5
 

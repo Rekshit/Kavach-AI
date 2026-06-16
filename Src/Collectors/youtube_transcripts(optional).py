@@ -58,7 +58,6 @@ api = YouTubeTranscriptApi()
 def fetch_transcript(video_id):
 
     try:
-
         transcript_list = api.list(video_id)
 
         try:
@@ -83,16 +82,26 @@ def fetch_transcript(video_id):
             for item in data
         )
 
-        return full_text, transcript.language_code
+        return full_text, transcript.language_code, "success"
 
     except Exception as e:
 
-        print(
-            f"❌ {video_id} | "
-            f"{type(e).__name__}"
-        )
+        error_name = type(e).__name__
 
-        return None, None
+        print(f"❌ {video_id} | {error_name}")
+
+        # Permanent failures
+        permanent_errors = [
+            "TranscriptsDisabled",
+            "NoTranscriptFound",
+            "VideoUnavailable"
+        ]
+
+        if error_name in permanent_errors:
+            return None, None, "permanent"
+
+        # Everything else is temporary
+        return None, None, "temporary"
 
 # ==================================================
 # LOAD EXISTING SUCCESSFUL TRANSCRIPTS
@@ -223,8 +232,8 @@ def build_transcript_dataset():
             f"\n[{processed_this_run + 1}/{MAX_VIDEOS_PER_RUN}] "
             f"Fetching: {video_id}"
         )
-
-        transcript_text, language = fetch_transcript(
+        
+        transcript_text, language, status = fetch_transcript(
             video_id
         )
 
@@ -259,6 +268,38 @@ def build_transcript_dataset():
                 ignore_index=True
             )
 
+            temp_df.drop_duplicates(
+                subset=["video_id"],
+                keep="first",
+                inplace=True
+            )
+
+            temp_df["published_at"] = pd.to_datetime(
+                temp_df["published_at"]
+            )
+
+            creator_order = [
+                "Dhruv Rathee",
+                "TheRedMike",
+                "Prabhjot Speaks",
+                "HARSHIT YADAV"
+            ]
+
+            temp_df["creator"] = pd.Categorical(
+                temp_df["creator"],
+                categories=creator_order,
+                ordered=True
+            )
+
+            temp_df = temp_df.sort_values(
+                by=["creator", "published_at"],
+                ascending=[True, False]
+            )
+
+            temp_df["published_at"] = temp_df[
+                "published_at"
+            ].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
             save_transcripts(temp_df)
 
             print(
@@ -266,17 +307,16 @@ def build_transcript_dataset():
                 f"({language})"
             )
 
-        else:
-
+        elif status == "permanent":
+            
             failed_results.append({
                 "video_id": video_id,
                 "creator": row["creator"],
                 "title": row["title"],
                 "video_url": row["video_url"],
-                "failed_at":
-                    datetime.now().strftime(
-                        "%Y-%m-%d %H:%M:%S"
-                    )
+                "failed_at": datetime.now().strftime(
+                    "%Y-%m-%d %H:%M:%S"
+                )
             })
 
             temp_failed = pd.concat(
@@ -290,7 +330,12 @@ def build_transcript_dataset():
             save_failed(temp_failed)
 
             print(
-                "⚠️ Added to failed list"
+                "⚠️ Transcript permanently unavailable"
+            )
+
+        else:
+            print(
+                "🔄 Temporary failure - will retry next run"
             )
 
         sleep_time = random.uniform(
@@ -305,6 +350,10 @@ def build_transcript_dataset():
 
         time.sleep(sleep_time)
 
+    # ==================================================
+    # FINAL SAVE WITH SORTING
+    # ==================================================
+
     final_df = pd.concat(
         [
             existing_df,
@@ -313,12 +362,55 @@ def build_transcript_dataset():
         ignore_index=True
     )
 
+    # Remove duplicates just in case
+    final_df.drop_duplicates(
+        subset=["video_id"],
+        keep="first",
+        inplace=True
+    )
+
+    # Convert date for sorting
+    final_df["published_at"] = pd.to_datetime(
+        final_df["published_at"]
+    )
+
+    # Same creator order as metadata file
+    creator_order = [
+    "Dhruv Rathee",
+    "TheRedMike",
+    "Prabhjot Speaks",
+    "HARSHIT YADAV"
+    ]
+    final_df["creator"] = pd.Categorical(
+        final_df["creator"],
+        categories=creator_order,
+        ordered=True
+    )
+
+    # Sort by creator and newest first
+    final_df = final_df.sort_values(
+        by=["creator", "published_at"],
+        ascending=[True, False]
+    )
+
+    # Convert back to string
+    final_df["published_at"] = final_df[
+        "published_at"
+    ].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    # Failed file
     final_failed_df = pd.concat(
         [
             failed_df_existing,
             pd.DataFrame(failed_results)
         ],
         ignore_index=True
+    )
+
+    final_failed_df.drop_duplicates(
+        subset=["video_id"],
+        keep="first",
+        inplace=True
     )
 
     save_transcripts(final_df)

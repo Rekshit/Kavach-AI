@@ -27,10 +27,26 @@ OUTPUT_FILE = (
     "youtube_transcripts.csv"
 )
 
+FAILED_FILE = (
+    BASE_DIR /
+    "Data" /
+    "1. Raw" /
+    "Youtube" /
+    "youtube_failed_transcripts.csv"
+)
+
 OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
 
 # ==================================================
-# SINGLE API INSTANCE
+# SETTINGS
+# ==================================================
+
+MAX_VIDEOS_PER_RUN = 25
+MIN_DELAY = 2
+MAX_DELAY = 5
+
+# ==================================================
+# API INSTANCE
 # ==================================================
 
 api = YouTubeTranscriptApi()
@@ -42,14 +58,9 @@ api = YouTubeTranscriptApi()
 def fetch_transcript(video_id):
 
     try:
-
         transcript_list = api.list(video_id)
 
-        # Priority:
-        # Hindi → English → Any available transcript
-
         try:
-
             transcript = transcript_list.find_transcript(
                 ["hi", "en"]
             )
@@ -57,13 +68,11 @@ def fetch_transcript(video_id):
         except:
 
             try:
-
                 transcript = transcript_list.find_generated_transcript(
                     ["hi", "en"]
                 )
 
             except:
-
                 transcript = next(iter(transcript_list))
 
         data = transcript.fetch()
@@ -73,25 +82,32 @@ def fetch_transcript(video_id):
             for item in data
         )
 
-        return (
-            full_text,
-            transcript.language_code
-        )
+        return full_text, transcript.language_code, "success"
 
     except Exception as e:
 
-        print(
-            f"❌ {video_id} | "
-            f"{type(e).__name__}: {e}"
-        )
+        error_name = type(e).__name__
 
-        return None, None
+        print(f"❌ {video_id} | {error_name}")
+
+        # Permanent failures
+        permanent_errors = [
+            "TranscriptsDisabled",
+            "NoTranscriptFound",
+            "VideoUnavailable"
+        ]
+
+        if error_name in permanent_errors:
+            return None, None, "permanent"
+
+        # Everything else is temporary
+        return None, None, "temporary"
 
 # ==================================================
-# LOAD PREVIOUS DATA
+# LOAD EXISTING SUCCESSFUL TRANSCRIPTS
 # ==================================================
 
-def load_existing():
+def load_existing_transcripts():
 
     if OUTPUT_FILE.exists():
 
@@ -100,12 +116,8 @@ def load_existing():
         processed_ids = set(df["video_id"])
 
         print(
-            f"📂 Existing transcript file found."
-        )
-
-        print(
-            f"📂 Already processed "
-            f"{len(processed_ids)} videos.\n"
+            f"📂 Existing transcripts found "
+            f"({len(processed_ids)})"
         )
 
         return df, processed_ids
@@ -113,13 +125,42 @@ def load_existing():
     return pd.DataFrame(), set()
 
 # ==================================================
-# SAVE CHECKPOINT
+# LOAD FAILED VIDEOS
 # ==================================================
 
-def save_checkpoint(df):
+def load_failed_videos():
+
+    if FAILED_FILE.exists():
+
+        df = pd.read_csv(FAILED_FILE)
+
+        failed_ids = set(df["video_id"])
+
+        print(
+            f"📂 Existing failed videos found "
+            f"({len(failed_ids)})"
+        )
+
+        return df, failed_ids
+
+    return pd.DataFrame(), set()
+
+# ==================================================
+# SAVE FILES
+# ==================================================
+
+def save_transcripts(df):
 
     df.to_csv(
         OUTPUT_FILE,
+        index=False,
+        encoding="utf-8-sig"
+    )
+
+def save_failed(df):
+
+    df.to_csv(
+        FAILED_FILE,
         index=False,
         encoding="utf-8-sig"
     )
@@ -139,35 +180,64 @@ def build_transcript_dataset():
 
     metadata = pd.read_csv(METADATA_FILE)
 
-    existing_df, processed_ids = load_existing()
+    existing_df, processed_ids = load_existing_transcripts()
+
+    failed_df_existing, failed_ids = load_failed_videos()
 
     results = []
+    failed_results = []
+
+    processed_this_run = 0
 
     total_videos = len(metadata)
 
-    print(f"🎥 Total videos: {total_videos}\n")
+    print(f"\n🎥 Total videos in metadata: {total_videos}")
+    print(
+        f"🚀 Processing maximum "
+        f"{MAX_VIDEOS_PER_RUN} videos this run\n"
+    )
 
     for index, row in metadata.iterrows():
+
+        if processed_this_run >= MAX_VIDEOS_PER_RUN:
+
+            print(
+                f"\n🛑 Batch limit reached "
+                f"({MAX_VIDEOS_PER_RUN} videos)"
+            )
+
+            break
 
         video_id = row["video_id"]
 
         if video_id in processed_ids:
 
             print(
-                f"⏭️ Skipping already processed "
+                f"⏭️ Already processed: "
+                f"{video_id}"
+            )
+
+            continue
+
+        if video_id in failed_ids:
+
+            print(
+                f"⏭️ Already failed: "
                 f"{video_id}"
             )
 
             continue
 
         print(
-            f"[{index+1}/{total_videos}] "
+            f"\n[{processed_this_run + 1}/{MAX_VIDEOS_PER_RUN}] "
             f"Fetching: {video_id}"
         )
-
-        transcript_text, language = fetch_transcript(
+        
+        transcript_text, language, status = fetch_transcript(
             video_id
         )
+
+        processed_this_run += 1
 
         if transcript_text is not None:
 
@@ -190,7 +260,6 @@ def build_transcript_dataset():
 
             results.append(record)
 
-            # Save after every success
             temp_df = pd.concat(
                 [
                     existing_df,
@@ -199,23 +268,91 @@ def build_transcript_dataset():
                 ignore_index=True
             )
 
-            save_checkpoint(temp_df)
-
-            print(
-                f"✅ Saved transcript | "
-                f"{language}"
+            temp_df.drop_duplicates(
+                subset=["video_id"],
+                keep="first",
+                inplace=True
             )
 
-        # Random delay
-        sleep_time = random.uniform(2, 5)
+            temp_df["published_at"] = pd.to_datetime(
+                temp_df["published_at"]
+            )
 
-        print(f"⏳ Sleeping {sleep_time:.1f}s")
+            creator_order = [
+                "Dhruv Rathee",
+                "TheRedMike",
+                "Prabhjot Speaks",
+                "HARSHIT YADAV"
+            ]
+
+            temp_df["creator"] = pd.Categorical(
+                temp_df["creator"],
+                categories=creator_order,
+                ordered=True
+            )
+
+            temp_df = temp_df.sort_values(
+                by=["creator", "published_at"],
+                ascending=[True, False]
+            )
+
+            temp_df["published_at"] = temp_df[
+                "published_at"
+            ].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+            save_transcripts(temp_df)
+
+            print(
+                f"✅ Saved transcript "
+                f"({language})"
+            )
+
+        elif status == "permanent":
+            
+            failed_results.append({
+                "video_id": video_id,
+                "creator": row["creator"],
+                "title": row["title"],
+                "video_url": row["video_url"],
+                "failed_at": datetime.now().strftime(
+                    "%Y-%m-%d %H:%M:%S"
+                )
+            })
+
+            temp_failed = pd.concat(
+                [
+                    failed_df_existing,
+                    pd.DataFrame(failed_results)
+                ],
+                ignore_index=True
+            )
+
+            save_failed(temp_failed)
+
+            print(
+                "⚠️ Transcript permanently unavailable"
+            )
+
+        else:
+            print(
+                "🔄 Temporary failure - will retry next run"
+            )
+
+        sleep_time = random.uniform(
+            MIN_DELAY,
+            MAX_DELAY
+        )
+
+        print(
+            f"⏳ Sleeping "
+            f"{sleep_time:.1f}s"
+        )
+
         time.sleep(sleep_time)
 
-        # Cooldown after every 25 videos
-        if (index + 1) % 25 == 0:
-            print("🛑 Cooling down for 60 seconds...")
-            time.sleep(60)
+    # ==================================================
+    # FINAL SAVE WITH SORTING
+    # ==================================================
 
     final_df = pd.concat(
         [
@@ -225,15 +362,76 @@ def build_transcript_dataset():
         ignore_index=True
     )
 
-    save_checkpoint(final_df)
+    # Remove duplicates just in case
+    final_df.drop_duplicates(
+        subset=["video_id"],
+        keep="first",
+        inplace=True
+    )
 
-    print("\n===========================")
+    # Convert date for sorting
+    final_df["published_at"] = pd.to_datetime(
+        final_df["published_at"]
+    )
+
+    # Same creator order as metadata file
+    creator_order = [
+    "Dhruv Rathee",
+    "TheRedMike",
+    "Prabhjot Speaks",
+    "HARSHIT YADAV"
+    ]
+    final_df["creator"] = pd.Categorical(
+        final_df["creator"],
+        categories=creator_order,
+        ordered=True
+    )
+
+    # Sort by creator and newest first
+    final_df = final_df.sort_values(
+        by=["creator", "published_at"],
+        ascending=[True, False]
+    )
+
+    # Convert back to string
+    final_df["published_at"] = final_df[
+        "published_at"
+    ].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    # Failed file
+    final_failed_df = pd.concat(
+        [
+            failed_df_existing,
+            pd.DataFrame(failed_results)
+        ],
+        ignore_index=True
+    )
+
+    final_failed_df.drop_duplicates(
+        subset=["video_id"],
+        keep="first",
+        inplace=True
+    )
+
+    save_transcripts(final_df)
+    save_failed(final_failed_df)
+
+    print("\n==============================")
     print(
         f"✅ Total transcripts: "
         f"{len(final_df)}"
     )
-    print(f"📁 Saved: {OUTPUT_FILE}")
-    print("===========================\n")
+    print(
+        f"⚠️ Failed videos: "
+        f"{len(final_failed_df)}"
+    )
+    print(
+        f"📁 Saved: {OUTPUT_FILE}"
+    )
+    print(
+        f"📁 Failed: {FAILED_FILE}"
+    )
+    print("==============================\n")
 
 # ==================================================
 # RUN

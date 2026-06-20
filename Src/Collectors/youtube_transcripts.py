@@ -94,7 +94,10 @@ def fetch_transcript(video_id):
         permanent_errors = [
             "TranscriptsDisabled",
             "NoTranscriptFound",
-            "VideoUnavailable"
+            "VideoUnavailable",
+            "VideoUnplayable",
+            "AgeRestricted"
+
         ]
 
         if error_name in permanent_errors:

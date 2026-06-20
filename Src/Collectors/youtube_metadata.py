@@ -35,10 +35,19 @@ creators = {
     "Dhruv Rathee": "UC-CSyyi47VX1lD9zyeABW3w", 
     "TheRedMike": "UCW9A1mvMHxVrGViwx4WCbcQ", 
     "Prabhjot Speaks": "UCHvKJ6u9t9weize9wSSwbBQ",
-    "HARSHIT YADAV": "UC0ns0pA6WNxLhVJxJoyWg7Q"
+    "HARSHIT YADAV": "UC0ns0pA6WNxLhVJxJoyWg7Q",
+    "Tarun Kumar Kedia": "UC9wtYrne8S_5AVgxGnaz1-w",
+    "Aism India": "UCveMk-nhkgojmeUMWndZ8-w",
+    "News Pinch": "UCURG8Jv8fpoI_yoK5AAbMMQ",
+    "Vijender Masijeevi": "UCMzRxL-KAkGdQ9J3S3XbKxQ",
+    "Akshay Dixit": "UCyxmnhV5Qv7foKM7ZrF5V0w",
+    "Deepak Thakran Fitness": "UCqEfAnHU5Nlo_aSw4CLdfAA",
+    "Acute Facts": "UCk5rCaLPC2zb5szMCA5VAzA",
+    "Think With Yash": "UCTlqYXP37sSJL5wE0MEbEYw",
+    "Sarthak Documentaries": "UC5fcjujOsqD-126Chn_BAuA"
 }
 
-two_months_ago = datetime.now(timezone.utc) - timedelta(days=60)
+two_months_ago = datetime.now(timezone.utc) - timedelta(days=80)
 yt_data = []
 
 print("Starting YouTube data collection...")

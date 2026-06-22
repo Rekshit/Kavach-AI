@@ -144,7 +144,16 @@ creator_order = [
     "Dhruv Rathee",
     "TheRedMike",
     "Prabhjot Speaks",
-    "HARSHIT YADAV"
+    "HARSHIT YADAV",
+    "Tarun Kumar Kedia",
+    "Aism India",
+    "News Pinch",
+    "Vijender Masijeevi",
+    "Akshay Dixit",
+    "Deepak Thakran Fitness",
+    "Acute Facts",
+    "Think With Yash",
+    "Sarthak Documentaries"
 ]
 
 combined_df["creator"] = pd.Categorical(

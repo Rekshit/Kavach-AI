@@ -41,9 +41,9 @@ OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
 # SETTINGS
 # ==================================================
 
-MAX_VIDEOS_PER_RUN = 25
-MIN_DELAY = 2
-MAX_DELAY = 5
+MAX_VIDEOS_PER_RUN = 30
+MIN_DELAY = 1
+MAX_DELAY = 3
 
 # ==================================================
 # API INSTANCE

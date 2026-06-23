@@ -388,20 +388,20 @@ def build_transcript_dataset():
 
     # Same creator order as metadata file
     creator_order = [
-    "Dhruv Rathee",
-    "TheRedMike",
-    "Prabhjot Speaks",
-    "HARSHIT YADAV"
-    "Tarun Kumar Kedia",
-    "Aism India",
-    "News Pinch",
-    "Vijender Masijeevi",
-    "Akshay Dixit",
-    "Deepak Thakran Fitness",
-    "Acute Facts",
-    "Think With Yash",
-    "Sarthak Documentaries"
-    ]
+        "Dhruv Rathee",
+        "TheRedMike",
+        "Prabhjot Speaks",
+        "HARSHIT YADAV"
+        "Tarun Kumar Kedia",
+        "Aism India",
+        "News Pinch",
+        "Vijender Masijeevi",
+        "Akshay Dixit",
+        "Deepak Thakran Fitness",
+        "Acute Facts",
+        "Think With Yash",
+        "Sarthak Documentaries"
+        ]
     
     final_df["creator"] = pd.Categorical(
         final_df["creator"],

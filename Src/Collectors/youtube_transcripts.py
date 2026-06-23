@@ -41,9 +41,9 @@ OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
 # SETTINGS
 # ==================================================
 
-MAX_VIDEOS_PER_RUN = 30
+MAX_VIDEOS_PER_RUN = 25
 MIN_DELAY = 1
-MAX_DELAY = 3
+MAX_DELAY = 2
 
 # ==================================================
 # API INSTANCE
@@ -392,7 +392,17 @@ def build_transcript_dataset():
     "TheRedMike",
     "Prabhjot Speaks",
     "HARSHIT YADAV"
+    "Tarun Kumar Kedia",
+    "Aism India",
+    "News Pinch",
+    "Vijender Masijeevi",
+    "Akshay Dixit",
+    "Deepak Thakran Fitness",
+    "Acute Facts",
+    "Think With Yash",
+    "Sarthak Documentaries"
     ]
+    
     final_df["creator"] = pd.Categorical(
         final_df["creator"],
         categories=creator_order,

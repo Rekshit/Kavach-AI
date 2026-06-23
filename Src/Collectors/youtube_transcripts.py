@@ -391,7 +391,7 @@ def build_transcript_dataset():
         "Dhruv Rathee",
         "TheRedMike",
         "Prabhjot Speaks",
-        "HARSHIT YADAV"
+        "HARSHIT YADAV",
         "Tarun Kumar Kedia",
         "Aism India",
         "News Pinch",

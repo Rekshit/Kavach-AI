@@ -1,0 +1,27 @@
+{
+    "publication_date": "2026-04-06",
+    "total_events": 1,
+    "events": [
+        {
+            "publication_date": "2026-04-06",
+            "headline": "Police bust massive fake currency racket run from ashram in Gujarat, seizing over ₹2 crore in counterfeit notes",
+            "summary": "Police in Gujarat have uncovered a large-scale fake currency racket operating from the Shri Satyam Yog Foundation ashram. Authorities raided the premises, seizing more than ₹2 crore in counterfeit 500-rupee notes, along with specialized printing equipment, imported ink, and paper sourced from China. The alleged mastermind, Pradeep Jotangiya, reportedly enticed individuals by offering three fake 500-rupee notes for every genuine 500-rupee note. The 'Baba' associated with the ashram claimed he resorted to printing fake currency to help his followers after running out of money.",
+            "category": "Crime",
+            "location": "Gujarat, India",
+            "event_date": null,
+            "source_creators": [
+                "Acute Facts"
+            ],
+            "source_video_ids": [
+                "3KVFN_f83U8"
+            ],
+            "source_video_titles": [
+                "BABA BUSINESS | Fake Notes"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=3KVFN_f83U8"
+            ],
+            "confidence": 0.0
+        }
+    ]
+}

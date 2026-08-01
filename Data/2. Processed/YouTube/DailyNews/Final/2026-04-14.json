@@ -1,0 +1,69 @@
+{
+    "publication_date": "2026-04-14",
+    "total_events": 3,
+    "events": [
+        {
+            "publication_date": "2026-04-14",
+            "headline": "Samrat Chaudhary Appointed as New Chief Minister of Bihar",
+            "summary": "Samrat Chaudhary has been chosen as the new Chief Minister of Bihar, a decision that follows the recent Bihar elections where the NDA alliance secured a significant majority. The previous Chief Minister, Nitish Kumar, has reportedly been moved to a Rajya Sabha seat in Delhi. Samrat Chaudhary, son of Shakuni Chaudhary, has a notable political career, having served as an MLA, MLC, minister, and most recently as the Deputy CM of Bihar, with a political journey spanning RJD, JDU, and finally the BJP.",
+            "category": "Politics",
+            "location": "Bihar, India",
+            "event_date": null,
+            "source_creators": [
+                "Tarun Kumar Kedia"
+            ],
+            "source_video_ids": [
+                "Aal7aK-N4JM"
+            ],
+            "source_video_titles": [
+                "New CM of Bihar - Samrat Chaudhary!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=Aal7aK-N4JM"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-04-14",
+            "headline": "Noida Workers Protest Over Low Wages and Systemic Issues",
+            "summary": "Workers in Noida have engaged in protests, described by the reporter as a manifestation of years of suppressed grievances and systemic failures rather than mere violence. The protests highlight critical issues such as the low minimum wage in Noida, set at ₹13,690 per month, which is significantly lower than in nearby Delhi. The defunding of labor unions is also cited as a major contributing factor, as it has eliminated avenues for collective bargaining and left workers with no means to seek justice through official channels. Rising cost of living, partially attributed to the Iran-Israel conflict, further exacerbates the workers' plight, forcing them onto the streets.",
+            "category": "Social Issues",
+            "location": "Noida, Uttar Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Vijender Masijeevi"
+            ],
+            "source_video_ids": [
+                "OfEgE2BvBpI"
+            ],
+            "source_video_titles": [
+                "Noida Workers Protest Explained | System Failure or Law & Order Issue? Vijender Massijevi"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=OfEgE2BvBpI"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-04-14",
+            "headline": "Indian Government Allegedly Seeks to Control X's Community Notes Feature Under New IT Rules",
+            "summary": "The Indian government is reportedly attempting to gain control over the 'Community Notes' feature on X (formerly Twitter), leveraging new IT rules and citing concerns over the spread of misinformation. This move comes after instances where Community Notes fact-checked statements made by both the Prime Minister and an IT Minister. Critics express apprehension that such government intervention could lead to censorship, potentially suppress factual information that exposes officials, and undermine the platform's independent fact-checking capabilities, raising questions about who determines what constitutes 'true' or 'false' information.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "cIbAdKgxyb4"
+            ],
+            "source_video_titles": [
+                "This video will be removed⚠️🚨 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=cIbAdKgxyb4"
+            ],
+            "confidence": 1.0
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "publication_date": "2026-04-13",
+    "total_events": 2,
+    "events": [
+        {
+            "publication_date": "2026-04-13",
+            "headline": "Indian Government Reportedly Advocates for Removal of Public Interest Litigations (PILs) in Recent Sabarimala Case Discussion",
+            "summary": "In a recent discussion pertaining to the Sabarimala case, the Indian government reportedly submitted that 'the time has come not merely to recalibrate Public Interest Litigation but to remove it,' indicating a desire to eliminate PILs rather than just reform them. The Supreme Court, however, reportedly did not agree with this stance, noting that PILs are already allowed with careful consideration. The video highlights this as a significant attempt by the government to diminish a crucial public right.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Tarun Kumar Kedia"
+            ],
+            "source_video_ids": [
+                "86oJ96M4UOE"
+            ],
+            "source_video_titles": [
+                "PIL should be removed!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=86oJ96M4UOE"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-13",
+            "headline": "D-Mart's Turmeric and Red Chili Powder Fail FSSAI Safety Standards in Independent Testing Due to Bacterial Contamination",
+            "summary": "Independent testing commissioned by content creator Deepak Thakran revealed that D-Mart's turmeric and red chili powder failed FSSAI safety standards. The turmeric powder reportedly contained two types of bacteria exceeding permissible limits, and the red chili powder had one type exceeding limits. The creator noted that similar issues were reported in previous tests conducted by 'Trustified,' raising recurring concerns about D-Mart's hygiene and processing standards. Deepak Thakran is urging D-Mart to provide clarity and address these quality control problems, offering to re-test batches.",
+            "category": "Public Safety",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Deepak Thakran Fitness"
+            ],
+            "source_video_ids": [
+                "phukHbzG9aM"
+            ],
+            "source_video_titles": [
+                "D-Mart please clarify"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=phukHbzG9aM"
+            ],
+            "confidence": 0.95
+        }
+    ]
+}

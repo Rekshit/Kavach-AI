@@ -1,0 +1,412 @@
+{
+    "publication_date": "2026-04-26",
+    "total_events": 19,
+    "events": [
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Raghav Chadha and six other AAP Rajya Sabha MPs join BJP, citing party merger",
+            "summary": "Raghav Chadha, alongside a claimed six other Aam Aadmi Party (AAP) Rajya Sabha MPs (total seven out of ten), announced their merger with the Bharatiya Janata Party (BJP) on April 24, 2026. This move has been described as a strategic attempt to circumvent the Anti-Defection Law, leveraging the two-thirds majority rule for a party merger. The development follows allegations from AAP of BJP using central agencies, such as ED raids on MP Ashok Mittal's premises, to pressure its leaders. This has caused significant political fallout for AAP, particularly in Punjab ahead of upcoming elections. The MPs reportedly joining include Swati Maliwal, Harbhajan Singh, Sandeep Pathak, Ashok Mittal, Rajendra Gupta, and Vikram Saini.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-04-24",
+            "source_creators": [
+                "Prabhjot Speaks",
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "FbNc_4tsCgo",
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "RAGHAV CHADHA JOINS BJP : BJP'S MASTERSTROKE, END OF AAM AADMI PARTY?",
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FbNc_4tsCgo",
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Allegations of manipulated voter turnout percentages in recent West Bengal and Assam elections",
+            "summary": "Questions have been raised regarding the officially reported high voter turnout percentages (92% in West Bengal and 91% in Assam) in recent elections. Critics allege these figures are artificially inflated due to a 'mathematical flaw,' stemming from the deletion of millions of voter names from electoral rolls (known as the SIR issue), thereby reducing the total denominator for calculating turnout percentages.",
+            "category": "Politics",
+            "location": "West Bengal, Assam, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "voZREnujf5A",
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Real Numbers or Just a PR?🤡",
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=voZREnujf5A",
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Severe heatwave conditions reported across India, with temperatures reaching 44-45°C",
+            "summary": "India is experiencing severe heatwave conditions, with temperatures in several states reportedly reaching 44-45°C. The current global assessment places nine Indian cities among the world's top 20 hottest, indicating an intense start to the summer season.",
+            "category": "Environment",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "HARSHIT YADAV"
+            ],
+            "source_video_ids": [
+                "VZqIQhrn7F0"
+            ],
+            "source_video_titles": [
+                "⚠️ Warning  : Apne Bacho ko Bacha lo Wrna ‼️  #summer #heatwave #trending #shorts #reels #facts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=VZqIQhrn7F0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Bangladesh's per capita income reportedly surpasses India's",
+            "summary": "Bangladesh's per capita income has reportedly exceeded that of India, sparking discussions on economic comparisons between the two nations, despite significant population disparities that make direct comparison complex.",
+            "category": "Economy",
+            "location": "India, Bangladesh",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "uD-TzbDJMd0"
+            ],
+            "source_video_titles": [
+                "Bangladesh beats India? #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=uD-TzbDJMd0"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Police complaint filed against Mumbai woman for confronting BJP protesters",
+            "summary": "A police complaint has been filed against a Mumbai woman who went viral for publicly confronting BJP leaders protesting for women's reservation, urging them to move their demonstration from a public road. The complaint, lodged by Advocate Gunaratna Sadavarte's daughter, alleges the woman used 'derogatory words to break down constitutional mechanism,' triggering wider discussions on free speech and VIP culture.",
+            "category": "Public Safety",
+            "location": "Mumbai, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "CAG report reveals 32% of Ganga STPs discharging untreated water despite massive investment",
+            "summary": "A Comptroller and Auditor General (CAG) report has revealed that 32% of Sewage Treatment Plants (STPs) installed along the Ganga river in Uttarakhand are currently discharging untreated wastewater directly into the river. This issue persists despite significant investments of thousands of crores in the Namami Gange program since 2014, with E.coli bacteria levels reportedly exceeding safe limits by up to 40 times in the river.",
+            "category": "Environment",
+            "location": "Uttarakhand, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "IAS officer's daughter murdered, raped, and robbed in South Delhi; former domestic helper arrested",
+            "summary": "The 22-year-old daughter of a senior IAS officer, an IIT graduate and UPSC aspirant, was tragically murdered, raped, and robbed in her South Delhi residence in Kailash Hills. Police arrested Rahul Meena, a former domestic helper at the household, who has reportedly confessed to the crime, claiming he committed the acts after losing money in online betting and encountering resistance while attempting robbery.",
+            "category": "Crime",
+            "location": "South Delhi, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Migrant workers returning to villages from cities amid 'silent crisis'",
+            "summary": "A 'silent crisis' is unfolding in India as a significant number of migrant workers are reportedly returning to their villages from major cities like Delhi, Noida, and Surat. Factors contributing to this exodus include fears of losing government-provided rations if they do not vote in local elections, the burden of rising living costs such as the LPG crisis in industrial centers, and job insecurity exacerbated by automation and economic shifts. Viral videos show crowded railway stations as workers depart.",
+            "category": "Social Issues",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Second phase of US-Iran peace talks reportedly begins, led by Jared Kushner",
+            "summary": "The second phase of peace talks between the United States and Iran has reportedly begun, with former President Trump's son-in-law, Jared Kushner, leading the American delegation. Discussions are expected to address key geopolitical issues, including the Strait of Hormuz.",
+            "category": "International",
+            "location": "Middle East",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.7
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Manipur endures 5-day state shutdown amidst ongoing violence, Naga tribe involvement reported",
+            "summary": "Manipur has endured a 5-day state shutdown this week amidst persistent violence and unrest. This follows a missile blast on April 7 in Bishnupur district, which killed a BSF jawan's family, and subsequent mob violence. The conflict, historically between Meiteis and Kukis, has now reportedly drawn in the Naga tribe following the alleged killing of two Naga civilians by Kuki militants on April 18, leading to widespread protests and 'Indian Army Go Back' slogans. The prolonged instability is attributed to deep-seated ethnic divisions and a drug trafficking nexus within the Golden Triangle region.",
+            "category": "Public Safety",
+            "location": "Manipur, India",
+            "event_date": "2026-04-07",
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Bengaluru woman allegedly burns boyfriend alive during BDSM session over suspected infidelity",
+            "summary": "A disturbing incident in Bengaluru has been reported where a woman allegedly tied up her boyfriend and burned him alive during a BDSM session. The motive is suspected to be the woman's jealousy and feeling that her boyfriend was not giving her sufficient attention, leading her to believe he was having an affair.",
+            "category": "Crime",
+            "location": "Bengaluru, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "CNN investigative report exposes online 'rape academy' community in Europe and US",
+            "summary": "A CNN investigative report has exposed an extensive online community, operating through websites and Telegram groups, that allegedly instructs men on how to drug and rape their wives, record the acts, and profit from selling the videos. Originating in Poland, the scandal revealed one such website garnered up to 80 million visits last month, with an organized system facilitating drug sales via cryptocurrency and providing detailed training. The report indicates a global reach, with prevalence in countries like Poland, England, and Ireland, and significant consumption in the United States.",
+            "category": "Crime",
+            "location": "Europe, United States",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Telangana village panchayat launches initiative to celebrate girl child births with financial security",
+            "summary": "The Anantpet village panchayat in Telangana has launched a unique initiative to celebrate the birth of every girl child within the village, irrespective of their family's caste or background. As part of this program, the panchayat will also make a fixed deposit of ₹5000 in the name of each newborn girl, aiming to provide financial security for her future.",
+            "category": "Social Issues",
+            "location": "Anantpet, Telangana, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "West Bengal election campaign shifts focus to fish consumption debate",
+            "summary": "The West Bengal election campaign has taken an unusual turn, with political discourse shifting significantly to the topic of fish consumption rather than traditional development issues. The Trinamool Congress (TMC) allegedly propagated claims that the Bharatiya Janata Party (BJP) would ban fish if elected, leading prominent BJP figures like Himanta Biswa Sarma and Anurag Thakur to publicly consume fish or engage in fish-eating challenges to counter the narrative.",
+            "category": "Politics",
+            "location": "West Bengal, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Clash erupts between wedding baraatis, DJ, and police in Katni, Madhya Pradesh",
+            "summary": "A wedding procession in Katni, Madhya Pradesh, was interrupted by a clash involving baraatis, a DJ, and the police. The incident occurred after the baraat was delayed due to a flat tire, and the DJ, citing another booking, refused to continue playing music, leading to an altercation. Police were called to resolve the situation, resulting in further confrontation.",
+            "category": "Public Safety",
+            "location": "Katni, Madhya Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Five Indore police officers suspended for allegedly stealing gold during raid",
+            "summary": "Five police officers in Indore have been suspended following allegations that they stole 20 tolas of gold during a warranted search at a local businessman's residence. The raid was reportedly connected to a financial dispute involving a retired Assistant Commissioner of Police (ACP).",
+            "category": "Corruption",
+            "location": "Indore, Madhya Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Hyderabad engineer arrested for growing and selling cannabis on rooftop",
+            "summary": "A Hyderabad-based engineer, who transitioned from an IT job to organic farming, has been arrested for cultivating and allegedly selling cannabis from plants grown on his rooftop. Police acted on a tip-off from a neighbor regarding his 'work from home' cultivation activities.",
+            "category": "Crime",
+            "location": "Hyderabad, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Chinese woman runs large-scale snake breeding and venom trading business with 60,000 snakes",
+            "summary": "A woman in China is reportedly running a substantial snake breeding operation, housing approximately 60,000 snakes, including 50,000 pit vipers and 10,000 cobras. Her family business, which generates about ₹1.5 crore annually, involves trading snake venom for medical research and other uses, as well as supplying snakes for consumption in China.",
+            "category": "Business",
+            "location": "China",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-04-26",
+            "headline": "Journalist group questions police investigation in older TCS Nashik 'love jihad' case",
+            "summary": "The Association for Protection of Civil Rights (APCR), a journalist group, has held a press conference questioning the police investigation into the older TCS Nashik case, where Muslim managers were accused of harassing Hindu employees and attempting conversions. APCR highlighted loopholes, including the police's apparent lack of knowledge about the actual HR status of a key accused (Nida Khan) and the fact that the original FIR was not filed by a victim, suggesting the 'organized love jihad' angle was not proven. The group called for a retired judge to take over the probe.",
+            "category": "Crime",
+            "location": "Nashik, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "deqCqh-L4WU"
+            ],
+            "source_video_titles": [
+                "Raghav Chadha Switched, TCS Case Flipped | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=deqCqh-L4WU"
+            ],
+            "confidence": 0.8
+        }
+    ]
+}

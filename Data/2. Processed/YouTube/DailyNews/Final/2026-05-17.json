@@ -1,0 +1,472 @@
+{
+    "publication_date": "2026-05-17",
+    "total_events": 22,
+    "events": [
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Petrol and Diesel Prices Increased by ₹3 Per Litre in India",
+            "summary": "On May 15, 2026, petrol and diesel prices were hiked by approximately ₹3 per litre across India, with Delhi seeing petrol at ₹97.77 and diesel at ₹90.67 per litre, and Kolkata reaching ₹108.74 for petrol. This increase, the first in four years, is attributed to a spike in global crude oil prices (exceeding $120 per barrel, now $100-$115) due to the West Asia War, shipping disruptions in the Strait of Hormuz, and accumulated losses by state-run Oil Marketing Companies (OMCs) like IOC, BPCL, and HPCL. The government reportedly chose a staggered approach to avoid sudden shock and likely delayed the hike due to previous elections. This rise is expected to cause indirect inflation across the economy due to increased transport costs, impacting daily essentials, small businesses, farmers, and potentially leading to a weaker rupee and delayed interest rate cuts by the RBI. Further hikes remain a risk if crude oil prices stay elevated and geopolitical tensions continue.",
+            "category": "Economy",
+            "location": "India (Delhi, Kolkata, national impact)",
+            "event_date": "2026-05-15",
+            "source_creators": [
+                "Prabhjot Speaks",
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "aOWNe1qtwNg",
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "PETROL ₹100 SOON? WHY FUEL PRICES ARE RISING AGAIN?",
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=aOWNe1qtwNg",
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "NCB Seizes 227 kg of 'Jihadi Drug' Captagon Valued at ₹182 Crore in India",
+            "summary": "On May 16, 2026, Home Minister Amit Shah announced that the Narcotics Control Bureau (NCB) successfully seized approximately 227.7 kg of Captagon tablets and powder, with an estimated street value of ₹182 crore, under \"Operation Ragepill.\" The dangerous synthetic stimulant drug, often referred to as a \"jihadi drug\" due to its links with militant fighters in West Asia conflict zones, was reportedly intercepted at Gujarat's Mundra Port and Delhi's Napsarai area. This marks the first significant seizure of Captagon in India and is considered a major security warning, as the drug is known to enhance energy, alertness, and confidence but also causes aggression and violent behavior.",
+            "category": "Crime",
+            "location": "Mundra Port, Gujarat; Napsarai, Delhi, India",
+            "event_date": "2026-05-16",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "ziPQEDPDFYQ"
+            ],
+            "source_video_titles": [
+                "'JIHADI DRUG' BUSTED IN INDIA | AMIT SHAH'S OPERATION RAGEPILL"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=ziPQEDPDFYQ"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "India Signs 'Historical Deal' with Netherlands' ASML for Semiconductor Manufacturing",
+            "summary": "Prime Minister Modi, during a visit to the Netherlands, secured a \"historical deal\" with ASML, the world's sole manufacturer of advanced semiconductor machinery. As part of this agreement, ASML will supply its crucial equipment to Dholera Fab, which is set to become India's first commercial semiconductor fabrication facility. This collaboration, involving Tata Electronics, is seen as a significant step for India's future in technology and aims to establish the country as a major player in global semiconductor manufacturing, a sector currently dominated by countries like Taiwan and South Korea. The deal follows ASML's exit from the Chinese market due to US sanctions, creating a new market opportunity for India.",
+            "category": "Technology",
+            "location": "Netherlands (deal signing), India (impact)",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "hzdnFFvBmlQ"
+            ],
+            "source_video_titles": [
+                "This is really bigg for India's future. #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=hzdnFFvBmlQ"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "NEET UG Exam Cancelled After Alleged Paper Leak Affects 22 Lakh Students",
+            "summary": "The National Testing Agency (NTA) announced on May 12, 2026, the cancellation of the NEET UG exam, which was taken by 22 lakh students on May 3, 2026, due to an alleged paper leak. A chemistry professor, who was a member of the NTA's paper-setting committee, is accused of leaking the exam paper, selling it to a private WhatsApp group for ₹1-₹5 lakh. The incident has drawn widespread criticism, with reports indicating exact matches between leaked notes and the actual exam paper, even down to punctuation. This latest leak adds to a series of exam integrity issues across India, including previous NEET leaks in Jaipur (2021) and Patna/Hazaribagh (2024), and other competitive exams, raising concerns about systemic corruption and a lack of accountability within testing agencies.",
+            "category": "Education",
+            "location": "India (national exam)",
+            "event_date": "2026-05-12",
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "World's First AI-Powered Robot Monk, Gabi, Joins Temple in Seoul",
+            "summary": "Gabi, a four-foot tall AI-powered robot, has officially become the world's first robot monk after undergoing a complete Buddhist ceremony and taking vows at a temple in Seoul, South Korea. The robot has pledged not to harm any living being or other robots, to obey humans, avoid misleading anyone, and not to overcharge. This development highlights the unexpected integration of artificial intelligence into traditional and spiritual roles, stirring discussions about the future of AI and employment.",
+            "category": "Technology",
+            "location": "Seoul, South Korea",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "CBSE Students Report Widespread Issues with New On-Screen Marking System, Leading to Lower Scores",
+            "summary": "Students appearing for CBSE board exams are facing significant problems with the new On-Screen Marking (OSM) system, which involves scanning answer sheets and teachers marking them on computers. This new method has reportedly led to a considerable drop in passing percentages and an increase in compartment results. Teachers involved in the evaluation process have also expressed difficulties in accurately assessing answer sheets due to varying handwritings and unclear capture of punctuation marks, resulting in what many perceive as \"random marking.\" CBSE has dismissed initial complaints but offers re-evaluation services for a fee, drawing criticism amidst calls for greater transparency and fairness.",
+            "category": "Education",
+            "location": "India (national CBSE exams)",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Shubhendu Adhikari Becomes West Bengal CM, Announces Key Policy Reforms",
+            "summary": "Following recent elections, BJP's Shubhendu Adhikari has been appointed as the new Chief Minister of West Bengal. His administration has announced several significant policy changes, including renaming the previous government's Lakshmi Bhandar scheme to Annapurna Scheme and increasing its benefit for women from ₹1500 to ₹3000. Additionally, land has been allocated to the Border Security Force (BSF) for enhanced border fencing along the Bangladesh border, central government schemes previously ignored by the TMC government are being integrated, and the census circular, which the Mamata Government had overlooked, will now be implemented.",
+            "category": "Politics",
+            "location": "West Bengal, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Vijay Forms Government in Tamil Nadu, Implements Key Decisions on Welfare, Alcohol, and Women's Safety",
+            "summary": "Following his electoral victory, Vijay has formed the new government in Tamil Nadu and has promptly announced several major decisions. These include a 2% increase in Dearness Allowance (DA) for government employees and teachers, the closure of approximately 700 liquor shops located near schools and temples, and the launch of a new scheme named 'Singapen Atharadi Padai' focused on women's safety and security. These initial measures indicate the government's priorities in addressing issues related to employee welfare, alcohol consumption, and public safety.",
+            "category": "Politics",
+            "location": "Tamil Nadu, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "V. D. Satheesan of Congress Appointed as New Chief Minister of Kerala",
+            "summary": "The Congress party has appointed V. D. Satheesan as the new Chief Minister of Kerala, succeeding Pinarayi Vijayan. This leadership change comes after recent political developments in the state, ushering in a new administration.",
+            "category": "Politics",
+            "location": "Kerala, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Bihar CM Samrat Chaudhary Forms New Cabinet; Nitish Kumar's Son, Nishant Kumar, Appointed Health Minister",
+            "summary": "Bihar Chief Minister Samrat Chaudhary has announced the formation of his new 32-member cabinet, comprising 15 ministers from BJP, 13 from JDU, and four from other parties. The appointment of Nishant Kumar, son of former Chief Minister Nitish Kumar, as the new Health Minister has sparked significant public discussion and attracted widespread attention due to his perceived lack of experience and concerns about dynastic politics. The cabinet's formation marks a new political chapter in Bihar.",
+            "category": "Politics",
+            "location": "Bihar, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Alleged ₹55 Crore Land Scam Involving 50 IAS/IPS Officers in Bhopal Exposed",
+            "summary": "An investigative report by Dainik Bhaskar has uncovered an alleged land scam in Bhopal's Kolar area, involving 50 IAS and IPS officers. These officers reportedly purchased land worth ₹5 crore in the area one year before a ₹3200 crore bypass project was approved. Following the project's approval, the value of their land dramatically increased by 12 times, reaching ₹60 crore. This incident raises serious allegations of insider trading and corruption among high-ranking officials, despite rules prohibiting such actions by government employees and their families.",
+            "category": "Corruption",
+            "location": "Kolar area, Bhopal, Madhya Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Bureaucrats Allegedly Divert ₹6 Crore from National Sports Development Fund for Personal Amenities",
+            "summary": "An investigative report by the Indian Express has exposed the alleged misuse of over ₹6 crore from the National Sports Development Fund (NSDF) by bureaucrats between 2021 and 2025. The funds, which are exclusively designated for supporting athletes, were reportedly diverted by officials to construct swimming pools and squash courts in their private societies. This alleged corruption highlights a serious breach of trust and misappropriation of resources meant for national sports development.",
+            "category": "Corruption",
+            "location": "India (national fund)",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "23 Deaths in Indore Linked to Drinking Water Contaminated with Human Waste",
+            "summary": "It has been revealed that 23 people have died in Indore due to drinking water contaminated with human waste. The contamination was caused by a pipe leak located directly beneath a toilet. A 2019 Comptroller and Auditor General (CAG) report had previously highlighted the lack of a leak control program and indicated that ₹3400 crore allocated for water infrastructure remained unspent. Five years after the report, no action was taken, leading to the tragic loss of lives, underscoring severe negligence in public health infrastructure.",
+            "category": "Public Safety",
+            "location": "Indore, Madhya Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "17 Prisoners Escape Mizoram Jail Using Fake Court Orders",
+            "summary": "In an audacious incident, 17 \"hardcore criminals,\" including thieves, kidnappers, drug traffickers, and POCSO accused, escaped from a jail in Mizoram by presenting fake court orders. The mastermind, a prisoner named Jeremiah, allegedly used a computer inside the jail to fabricate release orders, while an accomplice waited outside in an ambulance. The jail staff, apparently verifying the fake documents, allowed the prisoners to walk out through the main gate. The scam was exposed later, prompting police to launch efforts to re-apprehend the escapees.",
+            "category": "Crime",
+            "location": "Mizoram, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Forensic Report Confirms Rat Poison (Zinc Phosphide) Caused Deaths in Mumbai Watermelon Case",
+            "summary": "Forensic investigation into the deaths of a Mumbai family, who fell ill after consuming watermelon with biryani, has confirmed that zinc phosphide, a chemical commonly used in rat poison, was the cause. This finding clarifies the mystery surrounding the incident that had previously led to public apprehension about eating watermelons. The origin of the poison and how it entered the food remains under investigation, suggesting a potential crime or accidental contamination.",
+            "category": "Public Safety",
+            "location": "Mumbai, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Indian Government Implements Four New Labor Codes, Merging 29 Existing Laws",
+            "summary": "The Indian government has implemented four new labor codes, consolidating 29 existing labor laws. Key changes introduced include the integration of gig workers (such as Ola, Uber, Zomato, Swiggy riders) into the Social Security Code, mandatory health insurance for employees over 40 years old, an increase in the threshold for government permission for factory layoffs from 100 to 300 workers, and a mandate that basic salary constitutes 50% of the Cost-to-Company (CTC). While daily work shifts can now extend up to 12 hours, total weekly working hours remain capped at 48, with overtime compensation required for any additional hours. However, the demand for a minimum wage of ₹26,000, raised during protests, has not been incorporated.",
+            "category": "Economy",
+            "location": "India (national policy)",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "NCRB 2024 Report Reveals Decrease in Overall Crime, Rise in Drug Overdose Deaths and Cybercrime",
+            "summary": "The National Crime Records Bureau (NCRB) has released its 2024 report, detailing crime statistics across India. The report indicates an overall 6% decrease in cognizable offenses, partly due to reclassification of minor crimes under the new Bharatiya Nyaya Sanhita (BNS). Crimes against women saw a 1.5% reduction, though cruelty by husbands still accounts for 42% of reported cases. However, drug overdose deaths surged by 50%, and cybercrime increased by approximately 17%. Delhi recorded the highest crime rate among cities, while Nagaland had the lowest among states. The report also suggests an improvement in law and order in Uttar Pradesh, based on qualitative assessments.",
+            "category": "Crime",
+            "location": "India (national statistics)",
+            "event_date": "2024",
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Over 100 Killed as Severe Cyclone Causes Widespread Devastation in Uttar Pradesh",
+            "summary": "A powerful cyclone, described as a \"bavandar\" (whirlwind), has caused extensive damage and claimed over 100 lives across 20-23 districts in Uttar Pradesh. The severe weather event resulted in the collapse of numerous trees, destruction of homes, and significant loss of property. The gravity of the disaster gained wider media attention after President Putin reportedly sent a letter of condolence to the Indian Prime Minister regarding the high death toll.",
+            "category": "Disaster",
+            "location": "Uttar Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Hindu Man Arrested for Allegedly Using Muslim Accomplice to Steal from Temples in Chitrakoot, UP",
+            "summary": "Police in Chitrakoot, Uttar Pradesh, have arrested Babar Shah in connection with a series of temple thefts, including valuable items and offerings. The investigation led to the arrest of Vijay Shukla, a Hindu man, identified as the alleged mastermind. Shukla reportedly claimed to be a \"religious man\" who avoided committing theft himself but orchestrated the crimes by employing Babar Shah, a Muslim, to carry them out. This unusual case highlights a \"secular crime\" and an ironic twist on religious-based criminal activities, which has garnered local attention.",
+            "category": "Crime",
+            "location": "Chitrakoot, Uttar Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Sonipat Man Brings Snake Charmer to Wife's Home After Calling Her a 'Snake' in Argument",
+            "summary": "In a bizarre attempt at reconciliation, a man in Sonipat hired a snake charmer and brought him to his wife's parental home. The wife had left him after he reportedly called her a \"snake\" during a domestic dispute. This unusual and dramatic gesture, intended to appease his spouse, quickly became a local spectacle, raising eyebrows about his methods of resolving marital conflicts.",
+            "category": "Social Issues",
+            "location": "Sonipat, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Assam's 'Hargila Army' Successfully Boosts Population of Endangered Greater Adjutant Stork",
+            "summary": "In Assam, a conservation movement led by local women, known as the 'Hargila Army' and spearheaded by Purnima Devi Barman, has achieved remarkable success in protecting the Greater Adjutant Stork (Hargilla). Previously considered an ill omen and hunted, leading to a drastic population decline to just 450 in 2007, the species is now thriving, with its numbers increasing to nearly 2000. The initiative involved educating local communities, running awareness campaigns, and creating Hargila-themed sarees to provide alternative livelihoods, effectively combating superstition and fostering conservation efforts at a community level.",
+            "category": "Environment",
+            "location": "Assam, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-05-17",
+            "headline": "Telangana's Adilabad District Installs Telescopes and Astronomy Labs in All Government Schools",
+            "summary": "Rajashree Shah, the Collector of Adilabad district in Telangana, has initiated a progressive program to equip every government school in the district with a telescope and an astronomy lab. This initiative aims to democratize access to scientific concepts like astrophysics and space exploration for young students, particularly those in underserved areas. By introducing these tools and labs, the district hopes to spark scientific curiosity from an early age, potentially nurturing future scientists and innovators from its local communities.",
+            "category": "Education",
+            "location": "Adilabad district, Telangana, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "J_lGuCRQrHc"
+            ],
+            "source_video_titles": [
+                "NEET Scam & Modi’s Appeal | Sunday Show"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=J_lGuCRQrHc"
+            ],
+            "confidence": 1.0
+        }
+    ]
+}

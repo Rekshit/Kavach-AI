@@ -1,0 +1,715 @@
+{
+    "publication_date": "2026-05-27",
+    "events": [
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Ukrainian Drone Attack on Student Dormitory in Russia Causes Multiple Casualties",
+            "summary": "Four days prior to this report, Ukraine carried out a drone attack on a student dormitory in Russia, resulting in a large number of student casualties. The video suggests drone operators intentionally targeted students, sparking significant outrage within Russia.",
+            "category": "International",
+            "location": "Russia",
+            "event_date": "2026-05-23",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "FKtTer0fye0"
+            ],
+            "source_video_titles": [
+                "Russia Poised To Hit Kiev With The Mightiest Force Ever. Saurabh Shahi Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FKtTer0fye0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Russia Launches Major Missile Attack on Kyiv, Prepares for Wider Offensive Targeting Civilian Infrastructure",
+            "summary": "Following a recent Ukrainian drone attack on a student dormitory, Russia launched a significant missile attack on Kyiv, involving over 100 missiles. Reports suggest Russia is now preparing for 'wanton destruction' of Kyiv's civilian infrastructure and is ready to target decision-making centers, including army command, intelligence offices, the President's house, and Parliament, marking a major shift in its war strategy.",
+            "category": "International",
+            "location": "Kyiv, Ukraine",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "FKtTer0fye0"
+            ],
+            "source_video_titles": [
+                "Russia Poised To Hit Kiev With The Mightiest Force Ever. Saurabh Shahi Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FKtTer0fye0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Russia Warns Western Diplomats and Citizens to Leave Kyiv Amid Escalating Conflict",
+            "summary": "Russia has issued a general warning to Western diplomats and citizens, including a specific warning conveyed by Russian Foreign Minister Lavrov to US official Marco Rubio, advising them to evacuate Kyiv. This comes in anticipation of imminent major Russian attacks and a potential shift in military targeting within the Ukrainian capital.",
+            "category": "International",
+            "location": "Kyiv, Ukraine",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "FKtTer0fye0"
+            ],
+            "source_video_titles": [
+                "Russia Poised To Hit Kiev With The Mightiest Force Ever. Saurabh Shahi Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FKtTer0fye0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Speculation Mounts Over Potential Russian Ground Attack on Kyiv from Belarus",
+            "summary": "Sources in Russia are reportedly speculating about a potential Russian ground attack on Kyiv launched from Belarus, using its strategic ally's territory as a 'force multiplier'. This echoes early stages of the war and is supported by observed force movements not only towards Kyiv but also on other Donbas fronts, suggesting a potential widespread offensive.",
+            "category": "International",
+            "location": "Kyiv, Ukraine (from Belarus)",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "FKtTer0fye0"
+            ],
+            "source_video_titles": [
+                "Russia Poised To Hit Kiev With The Mightiest Force Ever. Saurabh Shahi Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FKtTer0fye0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Ukrainian President Zelensky Warns of Preemptive Strike on Belarus",
+            "summary": "Ukrainian President Zelensky issued a video warning, reportedly two nights prior, stating that Ukraine would launch a preemptive strike on Belarus if that country is used by Russia to launch a ground attack on Kyiv. This statement follows speculation of a renewed Russian offensive from Belarusian territory.",
+            "category": "International",
+            "location": "Ukraine / Belarus",
+            "event_date": "2026-05-25",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "FKtTer0fye0"
+            ],
+            "source_video_titles": [
+                "Russia Poised To Hit Kiev With The Mightiest Force Ever. Saurabh Shahi Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FKtTer0fye0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "AIESL Employees Protest Against Non-Implementation of Labor Laws, Stagnant Salaries, Forced Retention, and Threats",
+            "summary": "Employees of AIESL, a government aircraft maintenance company, are protesting against alleged non-implementation of government labor and employment rules. They claim their salaries have not been increased for 8 years, with some senior technicians stuck at ₹35,000. Employees allege that 30-40 colleagues were terminated for raising concerns, and the General Manager, Gurmeet Singh, is refusing to accept resignations, issue No Objection Certificates (NOCs) for external employment, and has threatened employees with career destruction if they try to leave or seek legal recourse. Workers report feeling 'tortured' and forced to continue working even after completing their notice periods.",
+            "category": "Social Issues",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "Go-pZfVWrOw",
+                "1wl_elUBqmQ",
+                "SMxWZdoCcqM"
+            ],
+            "source_video_titles": [
+                "‘रिज़ाइन एक्सेप्ट नही किया, करियर तबाह करने की धमकी दी’‘",
+                "‘8 साल से कंपनी से सैलरी बढ़ाने की उम्मीद लेकिन…’‘",
+                "‘सरकारी कंपनी में ही लागू नहीं हो रहे सरकार के बनाए नियम ’विमानों का मेंटेनेंस करने वाले AIESL कर्मी"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=Go-pZfVWrOw",
+                "https://www.youtube.com/watch?v=1wl_elUBqmQ",
+                "https://www.youtube.com/watch?v=SMxWZdoCcqM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Air India and IndiGo Announce Reduction in Domestic Flights Amid Rising Jet Fuel Costs",
+            "summary": "Air travel in India is becoming more expensive as Air India plans to reduce its domestic flights by 22% and IndiGo by 6%. This decision, driven by soaring jet fuel prices attributed to the ongoing Gulf conflict, is expected to further increase airfares due to decreased supply and sustained demand.",
+            "category": "Economy",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xp5wtQ4t2Cs"
+            ],
+            "source_video_titles": [
+                "Maruti, Hyundai ने दाम बढ़ाए, Air India ने कम करीं Flights, Explained"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xp5wtQ4t2Cs"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Maruti Suzuki to Increase Car Prices by Up to ₹30,000 from June 1",
+            "summary": "Maruti Suzuki India has announced that it will increase the prices of all its passenger vehicles by ₹20,000 to ₹30,000, effective June 1, 2026. The price hike is attributed to a rise in input costs for manufacturing.",
+            "category": "Business",
+            "location": "India",
+            "event_date": "2026-06-01",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xp5wtQ4t2Cs"
+            ],
+            "source_video_titles": [
+                "Maruti, Hyundai ने दाम बढ़ाए, Air India ने कम करीं Flights, Explained"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xp5wtQ4t2Cs"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Hyundai Announces Car Price Hike of Up to ₹12,800, Effective June 1",
+            "summary": "Hyundai has decided to increase the prices of all its car models by up to ₹12,800, effective June 1, 2026. This decision was accelerated from an earlier plan in April due to continuously rising input costs for manufacturing and commodities.",
+            "category": "Business",
+            "location": "India",
+            "event_date": "2026-06-01",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xp5wtQ4t2Cs"
+            ],
+            "source_video_titles": [
+                "Maruti, Hyundai ने दाम बढ़ाए, Air India ने कम करीं Flights, Explained"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xp5wtQ4t2Cs"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "CBSE Acknowledges Answer Sheet Mix-up for Student Vedant; Journalist Accused of Labeling Him 'Pakistani'",
+            "summary": "A 12th-grade student named Vedant discovered that his CBSE Physics answer sheet was swapped with another student's, featuring different handwriting and unattempted or wrongly marked questions. After he publicized the issue on social media and through media interviews, CBSE acknowledged the mistake and provided his correct answer sheet. However, the student also faced online abuse, including being called 'Pakistani' by journalist Ashok Srivastava, which sparked outrage and further public debate about accountability and the treatment of students raising concerns about educational irregularities.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike",
+                "Think With Yash",
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "XuFx2AKPn1I",
+                "O1DKHvgCY9c",
+                "YAjnEBW6cAw",
+                "2so2jxJ37Mw",
+                "axW-i-Je3_w",
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "‘Answer sheet बदल जाना बहुत बड़ी गलती’",
+                "‘ट्रोल्स मेरे बारे में बोलने से पहले ख़ुद को आइने में देखिए’",
+                "‘बहुत गुस्सा आया जब बड़े पत्रकार ने हमें पाकिस्तानी बोला’",
+                "क्या शिक्षा मंत्री का इस्तीफ़ा मांगना गुनाह है? अब नहीं बोलेंगे तो कब बोलेंगे?",
+                "Samay Raina❌ Govt. ✅",
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=XuFx2AKPn1I",
+                "https://www.youtube.com/watch?v=O1DKHvgCY9c",
+                "https://www.youtube.com/watch?v=YAjnEBW6cAw",
+                "https://www.youtube.com/watch?v=2so2jxJ37Mw",
+                "https://www.youtube.com/watch?v=axW-i-Je3_w",
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Porters at ISBT Kashmiri Gate Protest Poor Working Conditions and Lack of Government Support",
+            "summary": "Porters (coolies) at the ISBT Kashmiri Gate bus terminal in Delhi are protesting against their deplorable working conditions and the Delhi government's alleged failure to provide basic facilities and recognition. They report stagnant low wages, lack of medical and travel benefits, insufficient resting areas, unhygienic drinking water, and structural safety concerns in their designated resting rooms, which are located directly beneath a vehicle parking area. Despite decades of work, they claim multiple governments have ignored their pleas for better treatment, in stark contrast to railway coolies who receive government benefits. The new generation of porters is reportedly unwilling to continue the profession due to these poor conditions.",
+            "category": "Social Issues",
+            "location": "ISBT Kashmiri Gate, Delhi, India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "3dwQhF79ZGQ"
+            ],
+            "source_video_titles": [
+                "ISBT कश्मीरी गेट बस अड्डे पर पोर्टर्स को कुली का दर्जा भी नहीं देती सरकार।"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=3dwQhF79ZGQ"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "South Delhi Residents Receive Contaminated and Foamy Water; Officials Blame Low Pressure and Sewer Contamination",
+            "summary": "Residents of Dakshinpuri and Badarpur in South Delhi are receiving dirty, sticky, foul-smelling, and foamy water, which has reportedly led to children falling ill. Local MLA Prem Chauhan and Councillor Rinku Kanwajiya, when approached by residents, learned from Delhi Jal Board (DJB) officials that they are only able to supply 2 MGD of water instead of the required 6 MGD due to low pressure from the source. The contamination is attributed to old water pipelines being interconnected with new ones, with the old lines reportedly connected to sewers, leading to water mixing with sewage.",
+            "category": "Public Safety",
+            "location": "Dakshinpuri, Badarpur, South Delhi, India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "Phvk6FjrzyE",
+                "So68ULhaGPw"
+            ],
+            "source_video_titles": [
+                "दिल्ली के लोगों को मिल रहा गंदा झाग वाला पानी!",
+                "‘इस लिए हम पानी नहीं दे पा रहे…’"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=Phvk6FjrzyE",
+                "https://www.youtube.com/watch?v=So68ULhaGPw"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Government Orders Removal of Social Media Posts Demanding Education Minister's Resignation; Activist's Account Banned",
+            "summary": "Abhijit Dipke, founder of 'Cockroach Janata Party,' reported that his Instagram posts and videos demanding the resignation of Education Minister Dharmendra Pradhan were removed by government order under IT Act section 69. His X account was also officially banned by the government. These actions followed his public highlighting of various educational issues and demands for accountability.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike",
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "2so2jxJ37Mw",
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "क्या शिक्षा मंत्री का इस्तीफ़a मांगना गुनाह है? अब नहीं बोलेंगे तो कब बोलेंगे?",
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=2so2jxJ37Mw",
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Recent NEET Exam Paper Leak Affects Lakhs of Students",
+            "summary": "A recent NEET exam paper leak has been reported, affecting 2.25 lakh students and raising concerns about the integrity of the national medical entrance examination system. The incident is part of a recurring issue of mismanagement in India's education sector, with continued calls for accountability.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "2so2jxJ37Mw",
+                "axW-i-Je3_w"
+            ],
+            "source_video_titles": [
+                "क्या शिक्षा मंत्री का इस्तीफ़ा मांगना गुनाह है? अब नहीं बोलेंगे तो कब बोलेंगे?",
+                "Samay Raina❌ Govt. ✅"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=2so2jxJ37Mw",
+                "https://www.youtube.com/watch?v=axW-i-Je3_w"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "SSC GD Exam Faces Irregularities Including Paper Leak and Over-Issuance of Admit Cards",
+            "summary": "The SSC GD exam has reportedly faced significant irregularities, including a paper leak that occurred two days prior to this report in Uttar Pradesh. Additionally, students protested recently after exam centers allegedly issued 800 admit cards for a capacity of only 400 people, leading to mismanagement and student dissatisfaction.",
+            "category": "Education",
+            "location": "Uttar Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "2so2jxJ37Mw",
+                "axW-i-Je3_w"
+            ],
+            "source_video_titles": [
+                "क्या शिक्षा मंत्री का इस्तीफ़ा मांगना गुनाह है? अब नहीं बोलेंगे तो कब बोलेंगे?",
+                "Samay Raina❌ Govt. ✅"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=2so2jxJ37Mw",
+                "https://www.youtube.com/watch?v=axW-i-Je3_w"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "UPSC Civil Services Exam Criticized for Unprecedented Difficulty and Irrelevant Questions",
+            "summary": "The recent UPSC Civil Services exam has drawn criticism for being exceptionally difficult and including allegedly irrelevant questions. This has sparked widespread dissatisfaction among students preparing for the competitive examination.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "axW-i-Je3_w"
+            ],
+            "source_video_titles": [
+                "Samay Raina❌ Govt. ✅"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=axW-i-Je3_w"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "New Petition Launched Demanding Education Minister Dharmendra Pradhan's Resignation",
+            "summary": "Abhijit Dipke, founder of 'Cockroach Janata Party,' has launched a new online petition demanding the resignation of Education Minister Dharmendra Pradhan. The petition, which has already garnered 7.5 lakh sign-ups, calls for the minister's resignation due to alleged failures in addressing recurring paper leaks and widespread examination mismanagement in the country.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "2so2jxJ37Mw"
+            ],
+            "source_video_titles": [
+                "क्या शिक्षा मंत्री का इस्तीफ़ा मांगना गुनाह है? अब नहीं बोलेंगे तो कब बोलेंगे?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=2so2jxJ37Mw"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Indian Railways Approves First 10-Coach Hydrogen Train Set for Jind-Sonipat Route",
+            "summary": "On May 22, 2026, Indian Railways approved the launch of India's first 10-coach hydrogen train set. This train, designed to run on hydrogen fuel cells with zero carbon emissions (emitting only water vapor), will operate on the Jind-Sonipat route in Haryana, with an approved maximum speed of 75 km/h. This initiative is a step towards Indian Railways' goal of becoming a net-zero carbon emitter by 2030 and places India among select countries utilizing hydrogen train technology, particularly for routes where electrification is costly or difficult.",
+            "category": "Technology",
+            "location": "Jind-Sonipat route, Haryana, India",
+            "event_date": "2026-05-22",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "RtlGgdTacj0"
+            ],
+            "source_video_titles": [
+                "INDIA'S FIRST HYDROGEN TRAIN LAUNCHING SOON!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=RtlGgdTacj0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Adani Power Surpasses Infosys in Market Capitalization Amidst Heatwave-Driven Electricity Demand",
+            "summary": "Adani Power has become India's 11th most valuable company, surpassing Infosys in market capitalization. Its stock has surged by approximately 68% in 2026 so far, reaching about ₹4.85 lakh crore, primarily driven by a significant increase in electricity demand across India due to extreme heatwave conditions. In contrast, Infosys's stock has declined by nearly 29% this year, facing pressure from AI tools and automation impacting the IT sector.",
+            "category": "Business",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "Tbhhf-Ir9ug"
+            ],
+            "source_video_titles": [
+                "HOW EXTREME HEAT MADE ADANI POWER BIGGER THAN INFOSYS!! #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=Tbhhf-Ir9ug"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Patanjali Rosana Basmati Rice Fails Lab Test for High Pesticide Levels",
+            "summary": "A lab test of Patanjali Rosana Basmati Rice reportedly failed to meet FSSAI standards, revealing dangerously high levels of thiotoxyn and isoprothiolane pesticides. Thiotoxyn has been linked to potential harm to the nervous system and brain development with high or long-term exposure. The video creator, who funded the ₹12,000 test, stated that Patanjali rice showed the highest pesticide levels among three brands tested and offered to provide batch details for internal investigation, urging the company to address the public health concern.",
+            "category": "Public Safety",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Deepak Thakran Fitness"
+            ],
+            "source_video_ids": [
+                "O0eQY3IvPy0"
+            ],
+            "source_video_titles": [
+                "Patanjali Rice Failed"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=O0eQY3IvPy0"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Fuel Prices Surge Across India, Petrol and Diesel Exceed ₹100/Liter in All States",
+            "summary": "Petrol and diesel prices have seen a significant increase across India, with petrol rising by ₹2.61 and diesel by ₹2.71 this week, accumulating to a ₹7.5 hike within two weeks. Consequently, fuel prices now exceed ₹100 per liter in all Indian states. The government attributes the hikes to the ongoing West Asia crisis, while critics accuse media outlets of downplaying the impact on the common public.",
+            "category": "Economy",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Actor Ranveer Singh Banned by FWICE Following Withdrawal from 'Don 3' Film",
+            "summary": "Bollywood actor Ranveer Singh has been banned by the Federation of Western India Cine Employees (FWICE) after he allegedly exited Farhan Akhtar's 'Don 3' film just three weeks before shooting was set to begin. This withdrawal reportedly caused a loss of ₹45 crore for the filmmakers. FWICE, a union representing various film industry professionals, has instructed its members not to work with the actor.",
+            "category": "Entertainment",
+            "location": "Bollywood, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Severe Water Scarcity in Khargone, Madhya Pradesh, Highlights Worsening National Crisis",
+            "summary": "A video from Khargone district in Madhya Pradesh depicts young girls risking their lives to retrieve water from a deep well using ropes, as their village lacks piped water connections or functional borewells. This incident underscores a deepening water crisis across India, expected to worsen in the 'super El Nino' year, potentially affecting an estimated 60 crore people. Protests over water shortages have already begun in cities like Indore.",
+            "category": "Environment",
+            "location": "Khargone District, Madhya Pradesh, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "CBI Investigation Reveals Suspected Evidence Tampering in Twisha Sharma Dowry Death Case",
+            "summary": "The CBI investigation into the Twisha Sharma dowry death case in Bhopal has reportedly uncovered suspected evidence tampering. Allegations against her mother-in-law, Girbala Singh, an ex-judge, include making 46 calls to various officials immediately after the incident, the disappearance of two days' worth of CCTV footage from eight cameras, and deleted WhatsApp chats. These findings suggest a potential manipulation of the legal process.",
+            "category": "Crime",
+            "location": "Bhopal, India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Indian Athletes Achieve New National Records and International Success",
+            "summary": "Gurvinder Singh from Patiala has set a new national record in the 100-meter race, clocking 10.07 seconds in a qualifying race and breaking his own previous record. Additionally, athlete Vishal T.K. broke the 400-meter national record. Indian para-athletes also achieved significant success, securing over 100 medals, including 75 gold, at the recent World Para Athletics championships, highlighting progress in Indian athletics beyond cricket.",
+            "category": "Sports",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Delhi Gymkhana Club Ordered to Vacate Premises Due to Outstanding Dues and Security Concerns",
+            "summary": "The elite Delhi Gymkhana Club, situated on a 27-acre plot adjacent to the Prime Minister's residence, has been ordered by the Home Ministry to vacate its premises by June 5. The order cites outstanding dues of ₹47 crore and unspecified security concerns. The club, known for its exclusivity and operating on a nominal rent since the British era, has faced criticism regarding its privileged status and alleged role in political discussions.",
+            "category": "Politics",
+            "location": "Delhi, India",
+            "event_date": "2026-06-05",
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "b2w0ik7lr5A"
+            ],
+            "source_video_titles": [
+                "Media on Petrol, Ranveer Banned, CJP Blocked & More | Midweek"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=b2w0ik7lr5A"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Renewed Tensions in Strait of Hormuz and Oman Sea with US-Iran Military Engagements",
+            "summary": "Tensions have escalated in the Strait of Hormuz and Oman Sea, marked by recent US military actions against an Iranian Navy vessel. In retaliation, Iran claimed to have shot down a US MQ-9B drone and fired upon an F-35 aircraft that had entered its airspace. Furthermore, a ship was reportedly attacked by missiles in the Oman Sea, 60 nautical miles from Muscat, catching fire while the US Navy attempted to escort it through an Iranian blockade. Iran's state media also released video evidence claiming to show debris from the downed US drone. These events underscore the heightened military confrontation in the region.",
+            "category": "International",
+            "location": "Strait of Hormuz, Oman Sea",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "US Navy Reportedly Preparing 'Operation Freedom' to Clear Hormuz Blockade",
+            "summary": "The Wall Street Journal has reported that the US Navy is preparing to launch 'Operation Freedom,' an initiative aimed at escorting hundreds of ships currently blocked in the Oman Sea through the Strait of Hormuz. This development follows recent attacks in the region, including an Iranian missile attack on a ship being escorted by the US Navy.",
+            "category": "International",
+            "location": "Strait of Hormuz, Oman Sea",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Iran's Supreme Leader Warns US Against Military Bases in West Asia",
+            "summary": "Iran's Supreme Leader, Mustafa Khamenei, issued a strong message, stating that countries in West Asia will no longer serve as shields for US military bases. He declared that the US would have no safe haven in the region for launching attacks or establishing military installations, indicating a determined stance against American military presence.",
+            "category": "International",
+            "location": "West Asia",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Iran Sets Conditions for Peace Talks and Maintains Stance on Nuclear Program and Sanctions Relief",
+            "summary": "Iran has outlined its conditions for a peace agreement, demanding the unfreezing of its assets (with a first phase of $24 billion from $100 billion frozen assets), the lifting of all US economic sanctions, and the inclusion of Lebanon and Hezbollah in any ceasefire discussions. Iran also reiterated its commitment to not sending its uranium abroad or fully dismantling its nuclear program, asserting its nuclear activities are for domestic energy demands. Negotiations with the US are reportedly off-track due to recent military clashes.",
+            "category": "International",
+            "location": "Iran",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Israel Intensifies Ground Incursions into Lebanon, Causing Civilian Casualties",
+            "summary": "Israel has reportedly intensified its ground incursions into Lebanon, moving beyond the designated 'Yellow Zone' and advancing towards the Litani River. These escalating military actions have led to increased air strikes, resulting in civilian casualties, including child deaths. These operations are seen by some as a preemptive measure ahead of potential peace talks involving Lebanon.",
+            "category": "International",
+            "location": "Lebanon",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-05-27",
+            "headline": "Qatar and China Engage in Diplomatic Efforts to De-escalate US-Iran Tensions",
+            "summary": "Qatar has joined China in intensifying diplomatic efforts to mediate and de-escalate the ongoing tensions between the US and Iran. Qatari and Egyptian foreign ministers have engaged in phone discussions, and Qatari officials have met with Iranian counterparts, working towards a peaceful resolution amidst the escalating conflict in the Strait of Hormuz.",
+            "category": "International",
+            "location": "Qatar, China",
+            "event_date": null,
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "xjqbi6V0OoM"
+            ],
+            "source_video_titles": [
+                "Hormuz में फिर घमासान, कई जहाज़ तबाह, अब आगे क्या होगा? Latest Updates"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xjqbi6V0OoM"
+            ],
+            "confidence": 0.9
+        }
+    ]
+}

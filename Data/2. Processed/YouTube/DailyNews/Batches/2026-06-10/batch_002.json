@@ -1,0 +1,266 @@
+{
+    "publication_date": "2026-06-10",
+    "events": [
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Congress candidate Meenakshi Natarajan's Rajya Sabha nomination rejected in Madhya Pradesh, sparking political outcry and discrimination allegations",
+            "summary": "In Madhya Pradesh, Congress candidate Meenakshi Natarajan's nomination for a Rajya Sabha seat was rejected by the Returning Officer, leading to significant political controversy. The BJP had objected, alleging Natarajan concealed crucial information in her affidavit (Form 26) regarding a pending private complaint in a Telangana court. Congress argues that the complaint is preliminary, not an FIR, and that Natarajan was not given sufficient opportunity to clarify, accusing the decision of being politically motivated ('seat theft') and discriminatory. Congress leaders are protesting in Bhopal and outside the Election Commission office in New Delhi, demanding a review and considering challenging the decision in court.",
+            "category": "Politics",
+            "location": "Madhya Pradesh, Delhi, Telangana",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "oUqqSoD_OKY",
+                "-C2SGde-JyY",
+                "woIVGJmrdIs"
+            ],
+            "source_video_titles": [
+                "Election Commission ने क्या भेदभाव किया? Rajyasabha में Meenakshi और Parimal Nathani पर क्यों बवाल?",
+                "सीट चोरी हुई? BJP, Ambani के करीबी Parimal Nathani पर ECI के फैसले पर बवाल, Meenakshi के साथ भेदभाव?",
+                "चुनाव आयोग घिरा, RS Chunav में Congress Candidate Meenakshi Natarajan के साथ क्या हुआ जो बवाल?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=oUqqSoD_OKY",
+                "https://www.youtube.com/watch?v=-C2SGde-JyY",
+                "https://www.youtube.com/watch?v=woIVGJmrdIs"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Congress alleges discrimination by Election Commission in Jharkhand Rajya Sabha nomination process, contrasting with Madhya Pradesh decision",
+            "summary": "Congress has accused the Election Commission of discriminatory practices in Jharkhand, where the nomination papers of independent candidate Parimal Nathwani, supported by the BJP-led NDA, were initially held due to alleged irregularities but later accepted after being referred to the Central Election Commission. This decision is being contrasted sharply with the swift rejection of Congress candidate Meenakshi Natarajan's nomination in Madhya Pradesh, leading Congress to allege a biased approach by the ECI. Parimal Nathwani is identified as an industrialist and politician with ties to Reliance Industries and the Ambani family.",
+            "category": "Politics",
+            "location": "Jharkhand",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "-C2SGde-JyY"
+            ],
+            "source_video_titles": [
+                "सीट चोरी हुई? BJP, Ambani के करीबी Parimal Nathani पर ECI के फैसले पर बवाल, Meenakshi के साथ भेदभाव?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=-C2SGde-JyY"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Jharkhand youth protest widespread unemployment, alleged job selling, and recruitment irregularities, citing deaths in JSSC Excise Constable exam and JPSC answer key errors",
+            "summary": "Youth in Jharkhand are vociferously protesting against severe unemployment, alleged selling of government jobs for 30-40 lakh, and significant irregularities in recruitment processes. Specific grievances include the JSSC Excise Constable exam (notified 2018, exam in 2026), where approximately 20 candidates reportedly died during physical tests, and the JPSC (Jharkhand Public Service Commission) which recently released an answer key containing numerous errors. Protesters also highlight the lack of new vacancies for Sub Inspector/Daroga and Jharkhand Police for nearly a decade, accusing the state government of failing to deliver on job promises made by former Chief Minister Hemant Soren.",
+            "category": "Social Issues",
+            "location": "Jharkhand",
+            "event_date": "2026",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "4fia1LFvpGc"
+            ],
+            "source_video_titles": [
+                "’सरकार सोई हुई, जान की कीमत नहीं’ Jharkhand के युवा कौन-कौन सी नौकरी गिना गुस्सा गए?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=4fia1LFvpGc"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "US Apache helicopter shot down in Strait of Hormuz, US CENTCOM attributes attack to Iran",
+            "summary": "A US Apache helicopter conducting patrol in the Strait of Hormuz was reportedly shot down. After an investigation, US CENTCOM confirmed that Iran was responsible for deliberately firing upon the helicopter, leading to its downing. Two pilots were rescued after the incident.",
+            "category": "International",
+            "location": "Strait of Hormuz",
+            "event_date": "2026-06-09",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "1fVwCRF7FMY"
+            ],
+            "source_video_titles": [
+                "US IRAN War Update: 20 हमले किए अमेरिका ने, जवाब में ईरान ने 21, Israel के अलावा कौन से देश खुश?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=1fVwCRF7FMY"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "United States launches retaliatory strikes on 20 targets across Iran following the downing of a US Apache helicopter",
+            "summary": "In response to the downing of a US Apache helicopter in the Strait of Hormuz, the United States Central Command (CENTCOM) launched two waves of retaliatory strikes. These strikes targeted approximately 20 locations in Iran, including Qasim Island, Zahedan, Ahvaz, and Khuzestan, primarily focusing on air defense sites and radar systems.",
+            "category": "International",
+            "location": "Iran",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "1fVwCRF7FMY"
+            ],
+            "source_video_titles": [
+                "US IRAN War Update: 20 हमले किए अमेरिका ने, जवाब में ईरान ने 21, Israel के अलावा कौन से देश खुश?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=1fVwCRF7FMY"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Iran conducts retaliatory missile strikes on 21 targets, including US Navy's Fifth Fleet Headquarters in Bahrain and bases in Jordan and Kuwait",
+            "summary": "Following US retaliatory strikes on Iranian soil, Iran's Islamic Revolutionary Guard Corps (IRGC) launched its own counter-strikes, claiming to have targeted 21 locations. Confirmed impacts include a direct hit on the US Navy's Fifth Fleet Headquarters in Bahrain, along with missile launches towards Jordan (five missiles, all intercepted) and Kuwait. An impact was also reported in Haifa, though its origin is unconfirmed.",
+            "category": "International",
+            "location": "Bahrain, Jordan, Kuwait, Haifa (possible)",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "1fVwCRF7FMY"
+            ],
+            "source_video_titles": [
+                "US IRAN War Update: 20 हमले किए अमेरिका ने, जवाब में ईरान ने 21, Israel के अलावा कौन से देश खुश?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=1fVwCRF7FMY"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Israeli Defense Forces issue new evacuation notices in three southern Lebanese villages ahead of anticipated strikes against Hezbollah",
+            "summary": "The Israeli Defense Forces (IDF) have issued new evacuation notices in Arabic for residents of three villages in Southern Lebanon – Ghasaniye, Ansariyah, and Hemin al Foqa. Residents are instructed to move 100 meters away from these areas, indicating imminent Israeli strikes targeting Hezbollah networks in the region. This action follows a cycle of military exchanges between the US, Iran, and Israel, reflecting ongoing tensions.",
+            "category": "International",
+            "location": "Southern Lebanon",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "1fVwCRF7FMY"
+            ],
+            "source_video_titles": [
+                "US IRAN War Update: 20 हमले किए अमेरिका ने, जवाब में ईरान ने 21, Israel के अलावा कौन से देश खुश?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=1fVwCRF7FMY"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Indian startup Netra Semi develops A2000, India's first 12-nanometer Edge AI chip, poised to revolutionize defense and smart technologies",
+            "summary": "Indian startup Netra Semi has developed India's first 12-nanometer Edge AI chip, named A2000. This groundbreaking chip, completed in 2026 and manufactured at Taiwan's TSMC factory, enables on-device AI processing for various applications, including smart CCTV cameras, drones, robotics, industrial automation, and defense systems. It allows devices to analyze data and make real-time decisions without constant cloud connectivity. The development is attributed to engineer Jyotish Indirabhai, who returned to India with a vision to make the country self-reliant in semiconductor technology after facing job loss due to international sanctions following the 1998 Pokhran nuclear tests.",
+            "category": "Technology",
+            "location": "India, Taiwan",
+            "event_date": "2026",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "-Mm6JacCxOI",
+                "0iafpou2vFU"
+            ],
+            "source_video_titles": [
+                "भारत के हाथ लगा दुनिया का सबसे एडवांस AI Chip! Tech Field में कौन सी क्रांति आने वाली है?",
+                "भारत की ये AI Chip Tech Field में कौन सी क्रांति लाने वाली है? ऐसा क्या खोजा जो दुनिया चौंकी?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=-Mm6JacCxOI",
+                "https://www.youtube.com/watch?v=0iafpou2vFU"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Political ceremony to 'dedicate' a temporary Bailey bridge on the ruins of the collapsed Vikramshila Setu in Bihar draws public criticism",
+            "summary": "In Bhagalpur, Bihar, a temporary Bailey bridge, constructed after the collapse of the Vikramshila Setu into the Ganga on May 3rd, has become the subject of intense public and political criticism. Approximately 34 days after the original bridge's collapse, a minister is performing a 'dedication' ceremony on the temporary structure, which is meant for light vehicles and military use. Critics are denouncing the act as 'shamelessness' and 'magic,' highlighting the prolonged suffering of the public who relied on boats for transport and truckers facing massive jams, while politicians celebrate a temporary solution on the ruins of a failed infrastructure.",
+            "category": "Politics",
+            "location": "Bhagalpur, Bihar",
+            "event_date": "2026-06-06",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "LM5mRF0JWWE"
+            ],
+            "source_video_titles": [
+                "Bihar का Vikramshila Bridge के ध्वंसावशेष पर गेंदे के पुष्प अर्पित किए जा रहे हैं. #biharpolitics"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=LM5mRF0JWWE"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "Kwality Walls announces a shift from 'frozen desserts' (containing palm oil) to 'milk-based ice creams' for the Indian market",
+            "summary": "Kwality Walls, a prominent food brand, has announced a significant change in its product strategy for India. The company will transition from selling 'frozen desserts,' which typically contain palm oil, to exclusively offering 'milk-based ice creams.' The CEO emphasized that Kwality Walls is an ice cream company globally, implying India was an exception. Consumers are now urging the company to also remove palm oil from secondary components like chocolate coatings and wafer cones.",
+            "category": "Business",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Deepak Thakran Fitness"
+            ],
+            "source_video_ids": [
+                "TH59iwxbIeY"
+            ],
+            "source_video_titles": [
+                "Kwality walls BIG CHANGE"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=TH59iwxbIeY"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "AI data centers in Georgia and Virginia (USA) linked to severe groundwater depletion, causing mud in homes and skin problems, prompting court-issued stays",
+            "summary": "The expansion of AI data centers in parts of the United States is being linked to significant environmental and public health issues. In Georgia, residents resorted to court action after their homes began receiving mud instead of clean water, attributed to the data centers' high water consumption drastically lowering groundwater levels, leading to a court-issued stay. Similar problems, including skin issues, have been reported in Virginia. Concerns are rising about the environmental impact and sustainability of these water-intensive AI infrastructure developments.",
+            "category": "Environment",
+            "location": "Georgia, Virginia, USA",
+            "event_date": null,
+            "source_creators": [
+                "Acute Facts"
+            ],
+            "source_video_ids": [
+                "7BGEu1U_yi4"
+            ],
+            "source_video_titles": [
+                "Ai Vishwaguru?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=7BGEu1U_yi4"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-10",
+            "headline": "A new social media movement, 'Cockroach Janata Party' (CJP), emerges in India, culminating in a ground protest at Jantar Mantar demanding the Union Education Minister's resignation",
+            "summary": "In May 2026, a new social media movement named 'Cockroach Janata Party' (CJP) rapidly emerged across various platforms in India, mobilizing millions of youth through AI-generated images, videos, and political commentary. The movement, which reclaimed the term 'cockroach' initially used by a Chief Justice of India to describe unemployed youth and activists, is currently holding its first ground-level protest at Jantar Mantar in Delhi. Protesters are demanding the resignation of Union Education Minister Dharmendra Pradhan, highlighting widespread frustration over unemployment, economic conditions, and a perceived lack of opportunities.",
+            "category": "Politics",
+            "location": "India, Delhi (Jantar Mantar)",
+            "event_date": "2026-05",
+            "source_creators": [
+                "Vijender Masijeevi"
+            ],
+            "source_video_ids": [
+                "w2V5FbXqjuk"
+            ],
+            "source_video_titles": [
+                "Cockroach Janata Party Explained | India's Angry Generation And Why This Time Feels Different"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=w2V5FbXqjuk"
+            ],
+            "confidence": 0.95
+        }
+    ]
+}

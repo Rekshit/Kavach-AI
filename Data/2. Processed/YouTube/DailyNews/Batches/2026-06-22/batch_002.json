@@ -1,0 +1,75 @@
+{
+    "publication_date": "2026-06-22",
+    "events": [
+        {
+            "publication_date": "2026-06-22",
+            "headline": "Former IPS Kamyaa Mishra clarifies her role in an old lathi charge incident during an STET protest in Patna.",
+            "summary": "Former IPS officer Kamyaa Mishra addressed persistent questions and a viral video regarding an old lathi charge incident during an STET protest in Patna. She explained that the event occurred during a Vidhan Sabha session when protesters had blocked roads, disrupting VIP movement. Mishra clarified her role was to peacefully persuade the protesters to move to an alternative dharna site to clear the road, denying that she ordered any lathi charge, and stating that police personnel had used minimal force to disperse the crowd.",
+            "category": "Public Safety",
+            "location": "Patna, Bihar, India",
+            "event_date": null,
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "KYCCOfQjq7Y"
+            ],
+            "source_video_titles": [
+                "Patna में Kamyaa Mishra ने लाठीचार्ज क्यों कराया था? पुराना किस्सा सुना वायरल वीडियो पर क्या बोलीं?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=KYCCOfQjq7Y"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-06-22",
+            "headline": "Investigative report alleges EWS quota misuse in UPSC Civil Services Exam, implicating candidates from elite coaching institutes and those with existing wealth.",
+            "summary": "An investigative report by Indian Express, conducted by Shyam Lal, has uncovered alleged irregularities in the Economically Weaker Section (EWS) quota for the UPSC Civil Services Exam (CSE). The report analyzed 104 EWS-selected candidates and found that 67 had studied at top coaching centers with fees exceeding ₹2 lakh. Additionally, 28 candidates owned businesses or shops, and 10 were already working in MNCs. These findings raise doubts about their eligibility for EWS status, which is intended for the economically weaker general category with an annual family income up to ₹8 lakh. The report highlights an apparent inconsistency, as the same ₹8 lakh income criterion for OBC candidates designates them as 'creamy layer,' ineligible for reservation, leading to calls for a reconsideration of the EWS criteria.",
+            "category": "Corruption",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Vijender Masijeevi"
+            ],
+            "source_video_ids": [
+                "-BHrahyLhBo"
+            ],
+            "source_video_titles": [
+                "UPSC EWS Scam? 67 Candidates from Elite Coaching Institutes Under Scanner"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=-BHrahyLhBo"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-06-22",
+            "headline": "Widespread controversy surrounds NEET exam over alleged paper leaks, logistical failures, student suicides, and impact of political rallies.",
+            "summary": "The NEET examination is embroiled in widespread controversy following reports of alleged paper leaks, significant logistical failures, and student grievances. Students faced confusion and missed exams due to incorrect admit card information, with some being redirected over 100 km from their original centers. A Congress rally in Patna reportedly caused delays for several students, preventing them from entering examination centers even with minimal lateness. The situation has led to strong public outcry, protests (including the \"CJP Protest\"), and demands for the resignation of Education Minister Dharmendra Pradhan. Videos highlight tragic accounts, including a father whose 18-year-old son reportedly died due to a paper leak, and mention of 18 student deaths (implied suicides) linked to the exam stress and issues. Critics also lambasted political parties for prioritizing rallies and political posturing over student welfare, with one video sarcastically noting that while ministers enjoyed AC rooms, protesters slept on roads, and politicians had time for Yoga Day but not for addressing student suicides. The overall system is criticized as broken, contrasting India's handling of exams with countries like China, where student convenience is prioritized.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Acute Facts",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "xOTSIYJOqi0",
+                "N6PyUhwpgmo",
+                "O-874ll2ou8"
+            ],
+            "source_video_titles": [
+                "RE NEET DISASTER?",
+                "Not Just a Protest | Cockroach Janta Party",
+                "Nobody gives a F*ck about you #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=xOTSIYJOqi0",
+                "https://www.youtube.com/watch?v=N6PyUhwpgmo",
+                "https://www.youtube.com/watch?v=O-874ll2ou8"
+            ],
+            "confidence": 0.95
+        }
+    ]
+}

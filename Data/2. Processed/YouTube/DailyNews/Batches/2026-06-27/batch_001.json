@@ -1,0 +1,837 @@
+{
+    "publication_date": "2026-06-27",
+    "events": [
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Iran attacks Singapore-flagged vessel in Strait of Hormuz",
+            "summary": "On June 25, 2026, Iran attacked the Singapore-flagged cargo ship Ever Lovely with drones after it allegedly crossed the Strait of Hormuz without permission. The attack caused damage but no casualties, but marked an escalation in regional tensions.",
+            "category": "International",
+            "location": "Strait of Hormuz",
+            "event_date": "2026-06-25",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "NuZSUroeMBg",
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "Iran Strikes American Bases in Bahrain: What Happens Next? | Saurabh Shukla",
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=NuZSUroeMBg",
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "US launches retaliatory strikes against Iran",
+            "summary": "On June 27, 2026, the US Central Command confirmed launching strikes against Iran's missile and drone storage sites and coastal radar locations in Qeshm Island and Sirik. These strikes were in retaliation for Iran's attack on the Singapore-flagged commercial vessel Ever Lovely on June 25. Iran accused the US of breaking a peace deal and called the attacks \"brutal.\"",
+            "category": "International",
+            "location": "Qeshm Island, Sirik, Iran",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike",
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "NuZSUroeMBg",
+                "DOdr0ciwqZw",
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "Iran Strikes American Bases in Bahrain: What Happens Next? | Saurabh Shukla",
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains",
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=NuZSUroeMBg",
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw",
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Iran retaliates with strikes on US bases in Bahrain",
+            "summary": "Following US strikes on Iranian targets, Iran launched missiles and drones at US military bases in Bahrain. This marks further escalation in the ongoing tensions in the Persian Gulf region. Satellite images also reportedly reveal damage to the US Navy's Fifth Fleet command and satellite communication terminals in Bahrain from earlier Iranian attacks over the past three months.",
+            "category": "International",
+            "location": "Bahrain",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "NuZSUroeMBg",
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "Iran Strikes American Bases in Bahrain: What Happens Next? | Saurabh Shukla",
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=NuZSUroeMBg",
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Iran reportedly strikes another ship in Strait of Hormuz",
+            "summary": "Iran reportedly hit another ship with a projectile in the Strait of Hormuz, signaling its resolve to maintain control over the vital waterway and demonstrating that it will not relax its control despite US actions.",
+            "category": "International",
+            "location": "Strait of Hormuz",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "NuZSUroeMBg"
+            ],
+            "source_video_titles": [
+                "Iran Strikes American Bases in Bahrain: What Happens Next? | Saurabh Shukla"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=NuZSUroeMBg"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Donald Trump condemns Iran's attack on commercial ship",
+            "summary": "Donald Trump issued a statement calling Iran's drone attack on the Singapore-flagged commercial ship a \"foolish violation\" of the ceasefire agreement. Simultaneously, he hinted at a potential future trade deal with Iran, describing it as a \"lovely country.\"",
+            "category": "International",
+            "location": "United States",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Oman and Iran to charge fees for Strait of Hormuz passage",
+            "summary": "Oman and Iran have reportedly stated they will not relinquish control over the Strait of Hormuz and may begin charging fees for passage, as reported by Bloomberg. This move signals a shift from its pre-war status and could impact global oil trade.",
+            "category": "International",
+            "location": "Strait of Hormuz",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "IRGC warns Israel over flights in neighboring airspace",
+            "summary": "The Islamic Revolutionary Guard Corps (IRGC) issued a warning to Israel, stating that the presence of Israeli fighter jets in the airspace of neighboring countries en route to Iran constitutes a direct threat. The IRGC added that Iran reserves the right to respond if the US fails to restrain Israel.",
+            "category": "International",
+            "location": "Iran",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Hezbollah vows continued fight against Israel in Lebanon",
+            "summary": "Hezbollah has reiterated its commitment to fighting Israel until every inch of Lebanese territory is reclaimed, accusing Israel of continued attacks and human rights violations in Lebanon.",
+            "category": "International",
+            "location": "Lebanon",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Lebanese government reportedly negotiating recognition of Israel",
+            "summary": "The Lebanese government is reportedly negotiating with the US and Israel, with indications that it may be willing to recognize Israel. This potential development is seen as a move to marginalize Hezbollah and has drawn criticism from some factions.",
+            "category": "International",
+            "location": "Lebanon",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "DOdr0ciwqZw"
+            ],
+            "source_video_titles": [
+                "America Attacks Iran, Ceasefire Over? Saurabh Shukla Explains"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=DOdr0ciwqZw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Family's house bulldozed, leading to displacement and distress",
+            "summary": "A family's house was bulldozed by the government, leaving them homeless and unable to retrieve their belongings. The video captured a young man from the family expressing profound distress over the incident.",
+            "category": "Social Issues",
+            "location": null,
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "AwBpfoEu2U8"
+            ],
+            "source_video_titles": [
+                "घर पर चला बुलडोजर, छलका युवक का दर्द!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=AwBpfoEu2U8"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Controversy erupts after release of \"Operation Sindoor\" martyrs' names; Defence Minister Rajnath Singh accused of misleading Parliament",
+            "summary": "The Indian government officially released the names of six personnel (five Army, one Air Force) martyred during \"Operation Sindoor\" (Subedar Major Pawan Kumar, Rifleman Sunil Kumar, Lance Naik Dinesh Kumar, Agniveer Murari Nayak, Havildar Sunil Kumar Singh, and Air Sergeant Surendra Kumar Moga), whose names will be engraved on the National War Memorial's Tyag Chakra. This release sparked a political controversy, with opposition parties accusing Defence Minister Rajnath Singh of misleading Parliament in an August 28, 2025 speech where he claimed no casualties. The military had previously acknowledged these deaths on May 11, 2025.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks",
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY",
+                "WgJ2RqxSNSc",
+                "PNenU5GRVKM"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026",
+                "Rajnath Singh या Congress...Operation Sindoor में जवानों के बलिदान पर कौन सही? क्या है ये नया विवाद?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY",
+                "https://www.youtube.com/watch?v=WgJ2RqxSNSc",
+                "https://www.youtube.com/watch?v=PNenU5GRVKM"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "India launches \"Operation Aid Start\" for Venezuela following deadly earthquakes",
+            "summary": "India has launched \"Operation Aid Start\" to provide urgent relief assistance to Venezuela, deploying two Indian Air Force C-17 Globemaster aircraft. This follows deadly double earthquakes in Venezuela that have killed 235 people and injured over 4,300, causing widespread damage to buildings and medical infrastructure.",
+            "category": "Disaster",
+            "location": "Venezuela",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Mahesh Dixit appointed new Director of Intelligence Bureau",
+            "summary": "Mahesh Dixit, currently a Special Director in the Intelligence Bureau (IB), has been appointed as its next Director for a two-year tenure, replacing Tapan Kumar Deka. The Appointments Committee of the Cabinet, headed by Prime Minister Narendra Modi, approved his appointment.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Rahul Gandhi completes two years as Leader of Opposition, highlights key issues",
+            "summary": "Rahul Gandhi marked his two-year anniversary as the Leader of Opposition in the Lok Sabha, dedicating his tenure to amplifying the voice of the common man. He highlighted his focus on issues such as the NEET aspirants' fight, exposing alleged electoral frauds, and protecting the Constitution.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Speculation over imminent cabinet reshuffle by PM Modi; Dharmendra Pradhan under pressure",
+            "summary": "Reports suggest Prime Minister Narendra Modi is considering a cabinet reshuffle, possibly by Sunday or Monday. Union Minister Dharmendra Pradhan is notably under pressure, with discussions about potential action on his portfolio or position following the NEET paper leak controversy.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Indian Railways approves first hydrogen fuel cell power train for Jind-Sonipat route",
+            "summary": "Indian Railways has approved its first hydrogen fuel cell-powered train, which will operate on the Jind-Sonipat route in Haryana. This broad gauge network train is touted as one of the world's longest and most powerful hydrogen trains, placing India among countries developing hydrogen rail technology.",
+            "category": "Technology",
+            "location": "Haryana, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Ongoing investigation into alleged Ram Mandir donation scam; eight accused arrested",
+            "summary": "Police have arrested eight accused in connection with the alleged Ram Mandir donation scam and sent them to police custody until June 29, 2026. So far, ₹79.85 lakh has been recovered from allegedly misappropriated funds, reportedly stolen by temple trust employees from donation boxes. A C-Voter survey on June 23, 2026, found that 75% of respondents consider the alleged embezzlement reports serious, and 49% believe it will negatively impact the Yogi government's election performance.",
+            "category": "Corruption",
+            "location": "Ayodhya, Uttar Pradesh, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike",
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "5L-MYX9OOwM",
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "Will the Ram Mandir Scam Cost BJP Votes? C-Voter Survey |Dr. Kartikeya Batra",
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=5L-MYX9OOwM",
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Eight Pay Commission and DA hike progress; stakeholder meetings held",
+            "summary": "Excitement is growing among Central Government employees and pensioners regarding the Eighth Pay Commission and Dearness Allowance (DA) hike. Current CPI trends suggest a 2-3% DA increase in July 2026. Stakeholder meetings were held in Lucknow (June 22-23) and are continuing in Odisha and West Bengal.",
+            "category": "Economy",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "E249vnW4knY"
+            ],
+            "source_video_titles": [
+                "OPERATION SINDOOR HEROES | INDIA HELPS VENEZUELA | INTELLIGENCE BUREAU NEW DIRECTOR - JUNE 27, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=E249vnW4knY"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "OpenAI appoints Prabhjeet Singh as India Managing Director",
+            "summary": "OpenAI has appointed Prabhjeet Singh, formerly of Uber, as its India Managing Director. His role will focus on user growth, company adoption, partnerships, and engagement with government regulations to foster India's AI ecosystem.",
+            "category": "Technology",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Persistent Systems to acquire Germany's Nagarro SE in major AI engineering deal",
+            "summary": "Persistent Systems is set to acquire Germany-based AI engineering firm Nagarro SE in a two-step deal, which is expected to be a significant transaction in the AI engineering sector. The combined entity is projected to have an annual revenue of approximately $2.9 billion and over 46,000 employees across more than 40 countries.",
+            "category": "Business",
+            "location": "Germany",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Donald Trump expected to visit India early 2027 to finalize trade deal",
+            "summary": "Reports indicate that former US President Donald Trump is expected to visit India early next year (2027) to finalize a trade deal between the two countries. Senator Marco Rubio is reportedly working on arranging the visit and plans to visit India himself this year for preparations.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "HDFC Bank review finds no evidence for former chairman's allegations",
+            "summary": "HDFC Bank's internal and independent legal reviews have concluded that there is no strong evidence to support the allegations raised by former chairman Atanu Chakraborty in his resignation letter. Chakraborty, however, has questioned the transparency and legal basis of the bank's review process.",
+            "category": "Business",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Gold prices surge above $2,000 per ounce amid US inflation data",
+            "summary": "Gold prices have climbed above $2,000 per ounce, driven by recent US inflation data that suggests the Federal Reserve may adopt a less aggressive stance on interest rate hikes. Despite this surge, gold is still heading for its fourth consecutive weekly decline.",
+            "category": "Economy",
+            "location": "Global Market",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "SpaceX to join Nasdaq 100 Index from July 7",
+            "summary": "SpaceX has been confirmed for inclusion in the Nasdaq 100 Index starting July 7. This addition is expected to provide short-term support to SpaceX's stock price due to increased passive investing from exchange-traded funds (ETFs) and funds tracking the index.",
+            "category": "Business",
+            "location": "United States",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Sagar Adani advocates for rapid electrification at Global Energy Dialogue",
+            "summary": "During the London Climate Action Week, Sagar Adani, at the Global Energy Dialogue, emphasized the critical need for fast electrification globally. He stated that electrification, combined with large-scale energy storage, is no longer optional for countries seeking strong economic growth and better energy security, noting India's requirement for 2000 GW additional power capacity in 20 years.",
+            "category": "Environment",
+            "location": "London, United Kingdom",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "bGA0K83rXJw"
+            ],
+            "source_video_titles": [
+                "IRAN-US TENSION | OPENAI INDIA MD | SPACEX NASDAQ - JUNE 27, 2026 LATEST NEWS #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=bGA0K83rXJw"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Post-mortem report challenges Bihar Police claims in Bharat Tiwari encounter",
+            "summary": "The post-mortem report for Bharat Tiwari states he received five bullet wounds below the waist, including one from behind, directly contradicting the Bihar Police's claim of firing only two shots in self-defense. The report raises serious questions about the number and direction of bullets, and whether the incident was self-defense or an execution, putting the police's narrative under scrutiny.",
+            "category": "Crime",
+            "location": "Bihar, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "ck9boTmvanA",
+                "qNIgSdaTvMc"
+            ],
+            "source_video_titles": [
+                "‘5 गोली मारीं’ Bharat Tiwari के पोस्टमार्टम ने Bihar Police के कौन से झूठ का पर्दाफाश किया? Bihar"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=ck9boTmvanA",
+                "https://www.youtube.com/watch?v=qNIgSdaTvMc"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "FIR against Bharat Tiwari's father and brother withdrawn by Bihar Police",
+            "summary": "Bihar Police have withdrawn the Arms Act case against Bharat Tiwari's father, Kashinath Tiwari, and brother, Chandan Tiwari. They were initially accused of weapon possession and harboring in connection with the Bharat Tiwari encounter. This move has prompted questions regarding the initial filing of the case.",
+            "category": "Crime",
+            "location": "Bihar, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "qNIgSdaTvMc"
+            ],
+            "source_video_titles": [
+                "‘5 गोली मारीं’ Bharat Tiwari के पोस्टमार्टम ने Bihar Police के कौन से झूठ का पर्दाफाश किया? Bihar"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=qNIgSdaTvMc"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Judicial inquiry launched into Bharat Tiwari encounter case in Bihar",
+            "summary": "A judicial inquiry, headed by retired judge Vinod Kumar Sinha, has commenced into the Bharat Tiwari encounter case in Bihar. The judge visited Bharat Tiwari's village, met his parents and brother, and inspected the crime scene. Bihar CM Samrat Chaudhary stated the government is concerned and has formed a commission.",
+            "category": "Politics",
+            "location": "Bihar, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "qNIgSdaTvMc"
+            ],
+            "source_video_titles": [
+                "‘5 गोली मारीं’ Bharat Tiwari के पोस्टमार्टम ने Bihar Police के कौन से झूठ का पर्दाफाश किया? Bihar"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=qNIgSdaTvMc"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Khan Sir case hearing on June 30; arrest stay continues",
+            "summary": "The case involving popular teacher Khan Sir will proceed to a hearing on June 30, 2026. A stay on his arrest remains in effect, and he is reportedly cooperating with the ongoing police investigation, with an updated case diary submitted by the investigating officer.",
+            "category": "Education",
+            "location": "Bihar, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "lgVh-3IWRCg"
+            ],
+            "source_video_titles": [
+                "Khan Sir मामले में 30 जून को होगी सुनवाई. गिरफ़्तारी पर लगी रोक जारी, वकील क्या बोले?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=lgVh-3IWRCg"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Maharashtra TET exam paper leaked, exam cancelled; three arrested",
+            "summary": "The Teacher Eligibility Test (TET) in Maharashtra, scheduled for June 28, 2026, was cancelled after its question paper leaked a day prior. Bhivandi Police arrested three suspects following a tip-off and raid on June 27. Over 612,000 candidates were affected. Maharashtra Congress president Harshvardhan Sapkal criticized the Fadnavis government for the repeated leaks, while new exam dates are expected to be announced soon.",
+            "category": "Education",
+            "location": "Maharashtra, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "pFXse9KSW_c",
+                "VGGhr8xRy2I"
+            ],
+            "source_video_titles": [
+                "Maharashtra में Paper Leak कांड कैसे हुआ? 6 लाख बच्चों को कैसे बर्बाद करने की तैयारी थी?",
+                "Paper Leak फिर 6 लाख बच्चों को रुला गया, Fadnavis सरकार NEET कांड के बाद भी चूकी? Maharashtra TET"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=pFXse9KSW_c",
+                "https://www.youtube.com/watch?v=VGGhr8xRy2I"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Pune Fort Murder: Sia Goyal confesses to prior attempts, CM Fadnavis announces fast-track court",
+            "summary": "In the ongoing investigation into the murder of Ketan Agarwal, his fiancée Sia Goyal has confessed to attempting to kill him twice before successfully pushing him 400 feet down Lohagad Fort on June 19, 2026, with her alleged lover Chetan Chaudhary. Police suspect financial disparities motivated Sia's family to push her into marrying Ketan, despite knowing of her relationship with Chetan. Sia and Chetan are now blaming each other for the murder. Maharashtra CM Devendra Fadnavis met Ketan's father and announced the case will be heard in a fast-track court with Senior Advocate Ujjwal Nikam appointed as Special Public Prosecutor. Sia's father suffered a heart attack due to the stress, and both her parents have stated she should face the harshest punishment if found guilty. Police will recreate the crime scene.",
+            "category": "Crime",
+            "location": "Pune, Maharashtra, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "XKmGNJ6OOLA",
+                "HWYE6h68uF4",
+                "4dStYLXJoXk"
+            ],
+            "source_video_titles": [
+                "Pune Fort Murder: सिया या चेतन, किसने केतन का मर्डर किया प्लान? सिया के परिवार पर पुलिस को शक क्यों?",
+                "Pune Fort Murder: सिया और चेतन बचने के लिए कौन सी नई चाल चल रहे? सिया के परिवार पर पुलिस को शक क्यों",
+                "'Ketan को मारना, परिवार को बताने से आसान था...' Siya Goyal ने Ketan की हत्या पर क्या नए खुलासे किए?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=XKmGNJ6OOLA",
+                "https://www.youtube.com/watch?v=HWYE6h68uF4",
+                "https://www.youtube.com/watch?v=4dStYLXJoXk"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Former PMCH Principal accuses current Bihar government of conspiracy and humiliation",
+            "summary": "A former Principal of PMCH (Patna Medical College and Hospital) has publicly accused the current Bihar government of conspiracy and issuing a \"disrespectful decision\" against him, noting a lack of communication from health officials. He alleges moral degradation and an increase in scams within the government, which he states has been in power for 20 years.",
+            "category": "Politics",
+            "location": "Bihar, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "btWUq6wD-3I"
+            ],
+            "source_video_titles": [
+                "PMCH के पूर्व प्रिंसिपल ने Nitish Kumar की सरकार को याद पर मौजूदा सरकार पर क्या आरोप लगाए?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=btWUq6wD-3I"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Video goes viral showing MP Police slapping man and snatching phone",
+            "summary": "A video has circulated online showing Madhya Pradesh police personnel assaulting a man by slapping him and confiscating his mobile phone. The man claims he was unjustly targeted, and the viral video has sparked public concern over police conduct.",
+            "category": "Public Safety",
+            "location": "Madhya Pradesh, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "News Pinch"
+            ],
+            "source_video_ids": [
+                "PFtMA6_KhRo"
+            ],
+            "source_video_titles": [
+                "MP Police ने शख़्स को मारा थप्पड़, मोबाइल छीना, वीडियो वायरल | MP News | Madhya Pradesh"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=PFtMA6_KhRo"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Sonia Gandhi questions Modi government's silence on Gaza, citing new report",
+            "summary": "UPA Chairperson Sonia Gandhi has penned an article in the Indian Express, criticizing the Modi government's silence on the Gaza conflict and its perceived closeness to Israel, contrary to India's traditional foreign policy. She cited a June 2026 report by an Indian Civilian Commission, chaired by Justice S. Murlidhar, which concluded that Israel is committing genocide and causing immense destruction in Gaza. Rahul Gandhi later supported her stance on X, calling PM Modi's Israel visit a \"bewildering strategic decision.\"",
+            "category": "Politics",
+            "location": "India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "tK4nevp49vE"
+            ],
+            "source_video_titles": [
+                "Why Is India Silent on Gaza? Sonia Gandhi Questions Modi Govt| Saurabh Shukla"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=tK4nevp49vE"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Indian Civilian Commission report concludes Israel committing genocide in Gaza",
+            "summary": "An Indian Civilian Commission, chaired by Justice S. Murlidhar, released a report in June 2026 concluding that Israel is committing genocide against Palestinians in Gaza. The report details the destruction of 93% of schools, thousands of child deaths, and millions injured, urging India to speak up against the atrocities. This report is central to Sonia Gandhi's recent criticism of the Modi government's foreign policy.",
+            "category": "International",
+            "location": "Gaza",
+            "event_date": "2026-06",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "tK4nevp49vE"
+            ],
+            "source_video_titles": [
+                "Why Is India Silent on Gaza? Sonia Gandhi Questions Modi Govt| Saurabh Shukla"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=tK4nevp49vE"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Lucknow coaching center fire kills 14 students",
+            "summary": "A fire at a coaching center in Alibagh, Lucknow, two days ago (around June 25, 2026), resulted in the tragic deaths of 14 students. This incident has triggered widespread safety concerns and prompted administrative action in other cities.",
+            "category": "Disaster",
+            "location": "Lucknow, Uttar Pradesh, India",
+            "event_date": "2026-06-25",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "sshHaLREWKA"
+            ],
+            "source_video_titles": [
+                "क्या Lucknow में 14 लोगों की जान जाने के बाद जागा प्रशासन, सील हो रही कोचिंगों पर बोले छात्र!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=sshHaLREWKA"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "MCD seals multiple coaching centers and libraries in Delhi and Noida due to safety concerns",
+            "summary": "Following the fatal Lucknow coaching center fire, municipal authorities (MCD) initiated a major crackdown on June 27, sealing numerous libraries and coaching centers in Delhi's Mukherjee Nagar and Old Rajendra Nagar, as well as some in Noida, citing non-compliance with safety norms. This includes a Drishti IAS center in Mukherjee Nagar. Students are expressing concern over the disruption to their studies and the safety risks.",
+            "category": "Public Safety",
+            "location": "Delhi, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "sshHaLREWKA"
+            ],
+            "source_video_titles": [
+                "क्या Lucknow में 14 लोगों की जान जाने के बाद जागा प्रशासन, सील हो रही कोचिंगों पर बोले छात्र!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=sshHaLREWKA"
+            ],
+            "confidence": 0.0
+        },
+        {
+            "publication_date": "2026-06-27",
+            "headline": "Delhi government forms committee to regulate coaching centers post-Lucknow fire",
+            "summary": "Delhi Minister Ashish Sood announced that the government has accepted the Guha Committee report and formed a new committee under the Director of Higher Education. This committee will investigate and establish new standards for the upkeep, safety, and regulation of coaching centers, with 924 centers already under scrutiny. Those previously noticed will be sealed, and others given a month to comply.",
+            "category": "Public Safety",
+            "location": "Delhi, India",
+            "event_date": "2026-06-27",
+            "source_creators": [
+                "TheRedMike"
+            ],
+            "source_video_ids": [
+                "sshHaLREWKA"
+            ],
+            "source_video_titles": [
+                "क्या Lucknow में 14 लोगों की जान जाने के बाद जागा प्रशासन, सील हो रही कोचिंगों पर बोले छात्र!"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=sshHaLREWKA"
+            ],
+            "confidence": 0.0
+        }
+    ]
+}

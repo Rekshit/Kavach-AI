@@ -1,0 +1,51 @@
+{
+    "publication_date": "2026-06-30",
+    "events": [
+        {
+            "publication_date": "2026-06-30",
+            "headline": "Government Committee Releases Draft Report on Reforming Entrance Exams and Addressing Dummy Schools",
+            "summary": "A committee chaired by Higher Education Secretary and UGC Chairman Vineet Joshi has released a draft report proposing significant reforms to make entrance examinations like JEE, NEET, and CUET-UG 'less coachable.' The report suggests making school education more relevant and competitive, and designing exams to test analytical ability and subjects taught in schools. It also calls for addressing the issue of 'dummy schools' by strengthening the quality of existing schools. This initiative aims to reduce students' reliance on coaching institutes.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Vijender Masijeevi"
+            ],
+            "source_video_ids": [
+                "vbkj1xhhSmY"
+            ],
+            "source_video_titles": [
+                "JEE & NEET Coaching Will End? Govt’s Big Plan Explained | Dummy Schools Under Scanner"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=vbkj1xhhSmY"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-06-30",
+            "headline": "Controversy Surrounds India's Aggressive Ethanol Push Amidst Water Crisis Concerns, Health Impacts, and Vehicle Fuel Complaints",
+            "summary": "An aggressive government push for ethanol-blended fuels (including E85, E100 targets) led by Nitin Gadkari is facing significant controversy. Critics argue it could exacerbate India's water crisis, citing a NITI Aayog report projecting groundwater depletion in 21 major cities by 2030. Reports indicate that an ethanol factory in Barunihat, Meghalaya, is allegedly causing severe pollution and health issues, including cancer, skin diseases, and asthma, for locals, making the area one of the world's most polluted. Additionally, vehicle owners have reportedly complained about fuel-related problems after using ethanol-blended petrol, with Nitin Gadkari reportedly issuing an 'open challenge' for proof and dismissing critics as 'anti-national.' Allegations have also surfaced that opposition parties remain silent on the issue due to their leaders owning sugar factories, implying a conflict of interest.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Acute Facts",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "MoZzwM5fK3M",
+                "uDg2rfCelSw"
+            ],
+            "source_video_titles": [
+                "Ethnol Open Challenge | Gadkari",
+                "The Ethanol controversy⚠️🚨 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=MoZzwM5fK3M",
+                "https://www.youtube.com/watch?v=uDg2rfCelSw"
+            ],
+            "confidence": 0.9
+        }
+    ]
+}

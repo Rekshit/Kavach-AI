@@ -1,0 +1,89 @@
+{
+    "publication_date": "2026-07-01",
+    "events": [
+        {
+            "publication_date": "2026-07-01",
+            "headline": "Europe Grapples with Deadly Heatwave Causing Over 1300 Deaths and Widespread Infrastructure Damage",
+            "summary": "Europe is currently experiencing an unprecedented and deadly heatwave this year, with over 1300 recorded fatalities. The extreme heat has led to significant infrastructure disruptions and accidents, including melting railway tracks that caused a train derailment, melting roads and dustbins, a bus driver suffering a heatstroke that resulted in a crash, and an electric bus catching fire in the UK. Public transport systems like metros are also experiencing extreme heat, causing discomfort for passengers.",
+            "category": "Disaster",
+            "location": "Europe",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "FRe5D6Ia5NY"
+            ],
+            "source_video_titles": [
+                "Why Europe is Burning?🔥 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FRe5D6Ia5NY"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-07-01",
+            "headline": "European Governments Reportedly Imposing Fines for AC Use Amidst Heatwave to Reduce Emissions",
+            "summary": "Amidst a severe and ongoing heatwave, European governments are reportedly implementing policies that include fining citizens for using air conditioning and even removing AC units from homes. These measures are purportedly aimed at reducing greenhouse gas emissions. It is also highlighted that many hospitals across Europe reportedly lack air conditioning, compounding the challenges faced by the public during the extreme temperatures.",
+            "category": "Politics",
+            "location": "Europe",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "FRe5D6Ia5NY"
+            ],
+            "source_video_titles": [
+                "Why Europe is Burning?🔥 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FRe5D6Ia5NY"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-07-01",
+            "headline": "Scientists Link Europe's Extreme Heatwave to 'Omega Block' Phenomenon Intensified by Climate Change",
+            "summary": "Scientists have attributed the current extreme heatwave plaguing Europe to an atmospheric phenomenon known as an 'Omega Block.' While the Omega Block is a natural occurrence, scientists claim that its intensity has been significantly amplified by climate change, leading to the unprecedented and dangerous heat conditions across the continent.",
+            "category": "Science",
+            "location": "Europe",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "FRe5D6Ia5NY"
+            ],
+            "source_video_titles": [
+                "Why Europe is Burning?🔥 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FRe5D6Ia5NY"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "publication_date": "2026-07-01",
+            "headline": "India Records Over 3400 Daily Excess Deaths Due to Extreme Heat",
+            "summary": "India is facing a severe public health crisis due to extreme heat, with more than 3400 excess deaths being recorded daily across the country. This ongoing situation highlights the significant human cost of the extreme temperatures in India.",
+            "category": "Health",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "FRe5D6Ia5NY"
+            ],
+            "source_video_titles": [
+                "Why Europe is Burning?🔥 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=FRe5D6Ia5NY"
+            ],
+            "confidence": 1.0
+        }
+    ]
+}

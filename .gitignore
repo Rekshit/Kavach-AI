@@ -8,3 +8,9 @@ env/
 
 __pycache__/
 *.py[cod]
+
+run.log
+*.bak
+
+# Local source folder used to merge project files
+/Kavach-AI-main/

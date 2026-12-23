@@ -117,7 +117,7 @@ for name, channel_id in creators.items():
 
 # 4. Save results (Append new videos, remove duplicates, keep sorted)
 
-output_file = "Data/1. Raw/Youtube/youtube_metadata.csv"
+output_file = "Data/1. Raw/YouTube/youtube_metadata.csv"
 
 new_df = pd.DataFrame(yt_data)
 

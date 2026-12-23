@@ -15,7 +15,7 @@ METADATA_FILE = (
     BASE_DIR /
     "Data" /
     "1. Raw" /
-    "Youtube" /
+    "YouTube" /
     "youtube_metadata.csv"
 )
 
@@ -23,7 +23,7 @@ OUTPUT_FILE = (
     BASE_DIR /
     "Data" /
     "1. Raw" /
-    "Youtube" /
+    "YouTube" /
     "youtube_transcripts.csv"
 )
 
@@ -31,7 +31,7 @@ FAILED_FILE = (
     BASE_DIR /
     "Data" /
     "1. Raw" /
-    "Youtube" /
+    "YouTube" /
     "youtube_failed_transcripts.csv"
 )
 
@@ -49,7 +49,16 @@ MAX_DELAY = 2
 # API INSTANCE
 # ==================================================
 
-api = YouTubeTranscriptApi()
+import os
+from dotenv import load_dotenv
+from youtube_transcript_api.proxies import GenericProxyConfig
+
+load_dotenv(BASE_DIR / ".env")
+
+PROXY = os.getenv("TRANSCRIPT_PROXY")
+api = YouTubeTranscriptApi(
+    proxy_config=GenericProxyConfig(http_url=PROXY, https_url=PROXY) if PROXY else None
+)
 
 # ==================================================
 # FETCH TRANSCRIPT
@@ -91,6 +100,10 @@ def fetch_transcript(video_id):
         print(f"❌ {video_id} | {error_name}")
 
         # Permanent failures
+        if error_name in ("IpBlocked", "RequestBlocked"):
+            # Stop now; saved rows are kept and the next run resumes here.
+            raise SystemExit("YouTube blocked this IP. Will resume next run.")
+
         permanent_errors = [
             "TranscriptsDisabled",
             "NoTranscriptFound",
@@ -200,7 +213,7 @@ def build_transcript_dataset():
         f"{MAX_VIDEOS_PER_RUN} videos this run\n"
     )
 
-    for index, row in metadata.iterrows():
+    for index, row in metadata.sort_values("published_at", ascending=False).iterrows():
 
         if processed_this_run >= MAX_VIDEOS_PER_RUN:
 

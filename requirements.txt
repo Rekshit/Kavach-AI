@@ -1,4 +1,5 @@
-youtube-transcript-api
-streamlit
-google-generativeai
+pandas
 python-dotenv
+google-api-python-client
+google-genai
+youtube-transcript-api>=1.0

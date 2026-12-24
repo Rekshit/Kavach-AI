@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/status-prototype-FB923C">
 </p>
  
-<h3 align="center"><a href="https://YOUR-USERNAME.github.io/YOUR-REPO/">🚀 Open the live demo</a></h3>
+<h3 align="center"><a href="https://rekshit.github.io/Kavach-AI/">🚀 Open the live demo</a></h3>
  
 **Kavach AI** turns hours of Hindi and English YouTube news into short story cards, each linked to the videos it came from.
  

@@ -1,0 +1,444 @@
+{
+    "publication_date": "2026-07-24",
+    "events": [
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Massive Student Protests and Police Crackdown in Delhi on July 20, 2026, Over NEET Scams",
+            "summary": "On July 20, 2026, a large student protest march at Jantar Mantar and towards Parliament in Delhi faced a significant police crackdown. Protesters reported suspicious objects (broken van, stones) near the site, possibly planted to defame the protest. Delhi Police had reportedly removed security checks and imposed Section 163 of BNSS (prohibiting assembly of more than 5 people), installed welded barricades, communication jammers, and shut down internet in Central Delhi the night before. On the protest day, 5 metro stations were shut down. Police used lathi-charge, tear gas, electric shocks, and pellet guns against protesters, resulting in injuries and detentions. Journalists and ground reporters covering the event were also harassed and assaulted by police and plainclothes personnel, with some sustaining injuries (e.g., Ramit Verma of Being Human channel). Many police officers reportedly hid their nameplates and vehicle numbers. Despite forced eviction, protesters returned to Jantar Mantar in the evening. Nationwide solidarity protests also took place in various cities across India, including Lucknow, Allahabad, Ahmedabad, Kolkata, Mumbai, Bangalore, Goa, and Arunachal Pradesh.",
+            "category": "Public Safety",
+            "location": "New Delhi, India",
+            "event_date": "2026-07-20",
+            "source_creators": [
+                "Dhruv Rathee",
+                "Prabhjot Speaks",
+                "Acute Facts"
+            ],
+            "source_video_ids": [
+                "l-6Pm-112io",
+                "o_NWPMeUtOg",
+                "t5_AvO2nd-Y"
+            ],
+            "source_video_titles": [
+                "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026",
+                "FRIENDS?"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=l-6Pm-112io",
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg",
+                "https://www.youtube.com/watch?v=t5_AvO2nd-Y"
+            ],
+            "confidence": 0.95
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Sonam Wangchuk Forcibly Hospitalized During Hunger Strike, Announces Conditions for Breaking Fast",
+            "summary": "Social activist Sonam Wangchuk was forcibly taken by police from Jantar Mantar to Safdarjung Hospital on July 18, 2026, while on an indefinite hunger strike demanding action on NEET-related issues. Medanta Hospital later reported his condition as stable and alert, with treatment being administered with his informed consent. Sonam Wangchuk subsequently broke his hunger strike under three conditions: a parliamentary discussion on the government's lack of accountability regarding failing exam systems, compensation for families of students who died due to recent NEET paper leaks, and no legal cases against peaceful protesters. Prime Minister Modi also tweeted a prayer for Sonam Wangchuk's health.",
+            "category": "Politics",
+            "location": "New Delhi, India",
+            "event_date": "2026-07-18",
+            "source_creators": [
+                "Dhruv Rathee",
+                "Prabhjot Speaks",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "l-6Pm-112io",
+                "o_NWPMeUtOg",
+                "9lnzHiW5HYA"
+            ],
+            "source_video_titles": [
+                "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026",
+                "Is our Govt anti-national?😡 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=l-6Pm-112io",
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg",
+                "https://www.youtube.com/watch?v=9lnzHiW5HYA"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Government and CJP Negotiations Over NEET Protests Remain Stalled",
+            "summary": "Negotiations between the Centre and the CJP (Cockro Janata Party) regarding the ongoing NEET protests remain stalled. The Centre claimed it made four attempts to engage in dialogue, but the CJP reportedly rejected lower-level meetings, insisting on talks with the Prime Minister or a Union Cabinet Minister. Union Minister Jitendra Singh publicly stated the government's readiness for talks, but CJP maintained its demand for a neutral location or Jantar Mantar. On July 20, CJP leader Saurav Das met with Health Minister J.P. Nadda for only 10 minutes after a two-hour wait, a meeting that some sources characterized as a government distraction tactic.",
+            "category": "Politics",
+            "location": "New Delhi, India",
+            "event_date": "2026-07-20",
+            "source_creators": [
+                "Dhruv Rathee",
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "l-6Pm-112io",
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=l-6Pm-112io",
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "PM Modi Announces Fast-Track Courts for Paper Leak Culprits Amid NEET Protests",
+            "summary": "Prime Minister Modi issued his first public statement on the NEET student protests via an Instagram post, announcing the establishment of fast-track courts across the country to ensure swift and strict punishment for perpetrators of paper leaks. He instructed relevant authorities and officials to take necessary steps to implement this decision, emphasizing the protection of student interests and pledging no leniency for those compromising the future of the nation's youth. Critics, however, pointed out a contradiction, noting that the PM had previously stated two years ago (following an earlier NEET paper leak) that a strict law already existed and action would be taken, while the CBI is now reportedly stating there is no evidence against the 'kingpin' of that previous leak.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Dhruv Rathee",
+                "Prabhjot Speaks",
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "2wyw7bpmhtg",
+                "o_NWPMeUtOg",
+                "6JoVSPLkucA"
+            ],
+            "source_video_titles": [
+                "Friends.. Modi is Fooling you Again!",
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026",
+                "Ye Kya ho rha hai bhai 😭"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=2wyw7bpmhtg",
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg",
+                "https://www.youtube.com/watch?v=6JoVSPLkucA"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "CJP and Students Vow to Continue NEET Protests Until Education Minister Dharmendra Pradhan Resigns",
+            "summary": "Despite recent government actions and police crackdowns, the CJP (Cockro Janata Party) and student protesters have reiterated their commitment to continue the ongoing protests at Jantar Mantar and nationwide until Education Minister Dharmendra Pradhan resigns. The CJP has called for a nation-wide protest on July 24, 2026, specifically to condemn the brutal police action taken against protesters.",
+            "category": "Politics",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Dhruv Rathee",
+                "Prabhjot Speaks",
+                "Acute Facts",
+                "Think With Yash"
+            ],
+            "source_video_ids": [
+                "l-6Pm-112io",
+                "o_NWPMeUtOg",
+                "qNdoonHuyh8",
+                "9lnzHiW5HYA"
+            ],
+            "source_video_titles": [
+                "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026",
+                "Happy But Still Waiting!! | Protest Update",
+                "Is our Govt anti-national?😡 #shorts"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=l-6Pm-112io",
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg",
+                "https://www.youtube.com/watch?v=qNdoonHuyh8",
+                "https://www.youtube.com/watch?v=9lnzHiW5HYA"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Major Universities Issue Circulars Warning Students Against Participating in Protests",
+            "summary": "Several prominent educational institutions in India, including IIT Roorkee, Jawaharlal Nehru University (JNU), and Delhi University, have issued official circulars warning their students against participating in the ongoing protests. These circulars reportedly threaten legal action against students who do not comply.",
+            "category": "Education",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Sarthak Documentaries"
+            ],
+            "source_video_ids": [
+                "VjVUJErW71Q"
+            ],
+            "source_video_titles": [
+                "Message for Parents"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=VjVUJErW71Q"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Delhi Police Prepares Further Action Against Protesters, Including Potential Passport Cancellations",
+            "summary": "Delhi Police is reportedly preparing to take stricter action against protesters identified as being involved in violence during the recent Jantar Mantar protests. This includes potentially cancelling the passports of those directly involved. Police are actively using CCTV footage, video recordings, and other technical evidence to identify individuals participating in violence and vandalism. Some sources claim that the police themselves were responsible for much of the violence that occurred.",
+            "category": "Public Safety",
+            "location": "New Delhi, India",
+            "event_date": null,
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "India Alliance MPs Hold Silent Protest Against Police Action on Students",
+            "summary": "Following a meeting at Rahul Gandhi's residence, Members of Parliament and leaders from the India Alliance converged at the Mahatma Gandhi Memorial to hold a silent protest. Their demonstration was aimed at condemning the police action taken against student protesters.",
+            "category": "Politics",
+            "location": "New Delhi, India",
+            "event_date": null,
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Donald Trump Announces 10% Tariff on Indian Imports Made with Forced Labor",
+            "summary": "Donald Trump has announced a 10% tariff on products imported from India, specifically targeting goods believed to be manufactured using forced labor. This tariff is a reduction from an initial 12.5% plan, which was lowered after India modified its foreign trade policy to prohibit imports of products made with forced labor. Trade agreement discussions between India and the United States are reportedly ongoing.",
+            "category": "International",
+            "location": "United States",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Adani Group Denies Plans to Launch a New Airline",
+            "summary": "The Adani Group has publicly refuted recent media reports suggesting it was planning to launch its own airline. The company stated that it currently has no intentions of entering the airline business but will continue to expand its existing airport operations.",
+            "category": "Business",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Punjab & Sind Bank Aims for ₹1000 Crore Recovery in FY27 and International Expansion",
+            "summary": "Punjab & Sind Bank anticipates recovering over ₹1000 crore in the fiscal year 2027 as it prioritizes reducing bad loans. Additionally, the bank plans to establish its International Banking Unit in GIFT City by November and recently reported a strong net profit for the June quarter.",
+            "category": "Economy",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Nestle to Spin Off Global Water Business into Joint Venture with Platinum Equity",
+            "summary": "Nestle has decided to spin off its global water business by forming a 50-50 joint venture with Platinum Equity. This deal is expected to generate approximately $3.43 billion for Nestle. The new entity, named Paran, will encompass major water brands like Perrier, S. Pellegrino, and Nestle Pure Life. The transaction is projected to conclude in the first half of 2027.",
+            "category": "Business",
+            "location": "Global",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "SEBI Proposes New Draft Rules to Accelerate Investor Complaint Resolution",
+            "summary": "The Securities and Exchange Board of India (SEBI) has put forth new draft rules aimed at accelerating the resolution of investor complaints. Under these proposals, clearing corporations could be assigned responsibility for an online dispute resolution system. The proposed changes are currently open for public feedback.",
+            "category": "Economy",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "SBI Funds Management Plans $200 Million Technology-Focused Investment Fund",
+            "summary": "SBI Funds Management is planning to introduce a $200 million investment fund primarily focused on technology. Reports indicate a potential partnership with 314 Capital for this initiative, which will involve investments in private technology startups and companies. This move is expected to strengthen SBI Funds' position in India's alternative investment fund market.",
+            "category": "Business",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Sun Pharma Nears Completion of Major Acquisition of US Organon Company",
+            "summary": "Sun Pharma is advancing towards its largest acquisition to date, following the approval of the merger by shareholders of the US-based Organon Company. Upon completion, Organon will become a subsidiary of Sun Pharma. The deal still requires regulatory approvals and other formalities to be finalized, and is expected to bolster Sun Pharma's global presence.",
+            "category": "Business",
+            "location": "India, United States",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.85
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Caliber Mining & Logistics Shares Debut Strongly with 19% Premium on BSE",
+            "summary": "Shares of Caliber Mining & Logistics made a robust debut on the stock market, listing at nearly a 19% premium over its IPO price on the BSE. The Initial Public Offering had received an overwhelming response from investors, being oversubscribed 16.64 times. Post-listing, the company's market capitalization reached approximately ₹3295 crore, reflecting strong investor confidence.",
+            "category": "Business",
+            "location": "India",
+            "event_date": null,
+            "source_creators": [
+                "Aism India"
+            ],
+            "source_video_ids": [
+                "EShBq7glml4"
+            ],
+            "source_video_titles": [
+                "ADANI AIRLINE | HDFC BANK | GOOGLE RECORD PROFIT - 24, JULY 2026  #information"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=EShBq7glml4"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Massive 7,000-10,000 km Monsoon Cloud Band Observed Across Asia",
+            "summary": "A massive monsoon cloud band, spanning an estimated 7,000 to 10,000 kilometers, has been detected via satellite. This extensive band stretches across North India, the Himalayas, China, and extends to South Korea. Meteorologists are identifying this as one of the most active phases of the 2026 monsoon season, anticipating that it could help alleviate seasonal rainfall deficits, replenish reservoirs, and benefit Kharif crops.",
+            "category": "Environment",
+            "location": "Asia",
+            "event_date": null,
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.8
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "Cristiano Ronaldo's Retirement Expected to Cause Significant Commercial Loss for Portugal Football Team",
+            "summary": "Marketing experts, including Daniel Shah, are forecasting significant commercial repercussions for the Portugal national football team following the retirement of football superstar Cristiano Ronaldo. His brand value is considered to exceed that of the entire Portuguese football team, suggesting substantial losses in sponsorships, revenue, and global attention for the federation post-retirement.",
+            "category": "Sports",
+            "location": "Portugal",
+            "event_date": null,
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.75
+        },
+        {
+            "publication_date": "2026-07-24",
+            "headline": "15-Year-Old Vaibhav Suryavanshi Sets New World Record for Youngest T20I Half-Century",
+            "summary": "15-year-old Indian cricketer Vaibhav Suryavanshi has created a new world record in T20 International cricket. Playing against Zimbabwe, he achieved his first T20I half-century in just 18 balls, becoming the youngest player in the history of T20 International cricket to score a fifty.",
+            "category": "Sports",
+            "location": "Zimbabwe",
+            "event_date": null,
+            "source_creators": [
+                "Prabhjot Speaks"
+            ],
+            "source_video_ids": [
+                "o_NWPMeUtOg"
+            ],
+            "source_video_titles": [
+                "PM MODI BREAKS SILENCE ON NEET | INDIA BLOC PROTEST | CJP ANNOUNCES NEW PROTEST DATE - JULY 24, 2026"
+            ],
+            "source_urls": [
+                "https://www.youtube.com/watch?v=o_NWPMeUtOg"
+            ],
+            "confidence": 0.8
+        }
+    ]
+}
